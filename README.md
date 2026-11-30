@@ -36,7 +36,7 @@ Repoet samler alt som er **bekreftet** om båten: identitet, opprinnelse, regist
 5. [Drift og vedlikehold](docs/05-drift-og-vedlikehold.md)
 6. [Henvendelser og svar](docs/06-henvendelser.md)
 7. [Kilder](docs/07-kilder.md)
-8. [Åpne spørsmål, hypoteser og avkreftede påstander](docs/08-apne-sporsmal.md)
+8. [Åpne spørsmål og hypoteser](docs/08-apne-sporsmal.md)
 9. [Utstyrsregister (Mercury, Garmin, lys, styring, henger m.m.)](docs/09-utstyr.md)
 10. [Bilder](bilder/README.md)
 11. [Endringslogg](CHANGELOG.md)

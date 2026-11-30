@@ -33,16 +33,10 @@ Bildet `ArkivB_210_4a_0088.jpeg` i samlingen «Historiskt arkiv 80–90-tal», k
 - Oppdrett i havet ble innført på Åland på 1970-tallet og vokste raskt på 1980-tallet. Det var et marked for arbeidsbåter i aluminium der (D, Ålands vattenbruksstrategi 2021–2027).
 - Båten var registrert i Rogaland før 1998 (se [03](03-registrering-og-eierhistorikk.md)). Hvordan en båt fra Åland endte i Rogaland er ikke kjent. Den kan ha blitt importert av en forhandler eller et oppdrettsselskap.
 
-## Utelukkede produsenter (skriftlig svar 30.11.2026)
-
-| Verft | Svar |
-|---|---|
-| Kåre Holthe & Sønner AS, Kolvereid | Ikke tegnet eller bygget av dem |
-| Henriksen Båtbyggeri (nabo til Holthe) | Ikke bygget der, ifølge konstruktøren hos Holthe |
-| Kaasbøll Boats AS, Ansnes | Kjenner ikke båten |
-
-## Mulige kontakter på Åland (ikke kontaktet ennå)
-- Ålands sjöfartsmuseum, Mariehamn
+## Kontakter på Åland og i Sverige
+Utkastene ble skrevet 30.11.2026 og er ikke sendt ennå. Se [06 Henvendelser](06-henvendelser.md).
+- Ålands sjöfartsmuseum, Mariehamn: Workman-serien, verft og konstruktør
 - Ålandstidningen / Julius Sundbloms Bildarkiv: dato og bakgrunn for bildet av Workman 800
-- Verksteder i Mariehamn med lang historie: Zetterströms Mek. Verkstad & Slip (siden 1904), Nordmarin / Småbåtsvarvet Ab
-- Historiske verft: Lun-Mek (Mariehamn), som slo seg sammen med Algots varv i 1992. Algots varv het Alandia Yards fra 1992 til 1998 og bygget blant annet en 16 m redningsbåt i aluminium i 1994. Ingen kobling til Workman er påvist.
+- Ålands landskapsarkiv: foretaksregistre, avisannonser og båtmesser 1985–1998
+- Ålands fiskodlarförening: oppdrettere som husker Workman-båtene
+- SökBåt / Sweboat: hvor oppføringen av Workman 590 kommer fra

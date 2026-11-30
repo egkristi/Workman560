@@ -15,8 +15,6 @@
 
 Et originalt merkebrev inneholdt kjennemerke, navn, type, byggeår, byggemateriale, største lengde og bredde, motorens fabrikknummer og eierens navn og adresse. Hvis posten finnes, gir den trolig første eier og opprinnelig lengde.
 
-Den finske tolkningen av «L» er forkastet. I Finland består registreringsnummeret av P og sifre, og L brukes bare i Tenojoki-området. Traficom ble likevel spurt 30.11.2026, og mottak er bekreftet.
-
 ## Eierhistorikk
 
 | Periode | Eier / bruk | Nivå |

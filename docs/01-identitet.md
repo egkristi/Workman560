@@ -20,7 +20,7 @@
 | Registreringsnummer i dag | Ingen. Røde Kors har bekreftet at båten ikke var registrert fra deres side (D, 01.12.2025) |
 | Historisk registreringsmerke | `L-32447`, se [03 Registrering](03-registrering-og-eierhistorikk.md) |
 
-Mangel på skrognummer er forventet for en arbeidsbåt fra før 1998. Krav om CE-merking og skrognummer for fritidsbåter gjelder fra 16. juni 1998, og arbeidsbåter var ikke omfattet. En båtbygger som bygget rundt 100 arbeidsbåter i denne størrelsen bekreftet skriftlig at de aldri fikk byggenummer, fordi de ble regnet som for små (D, svar 30.11.2026, se [06](06-henvendelser.md)).
+Mangel på skrognummer er forventet for en arbeidsbåt fra før 1998. Krav om CE-merking og skrognummer for fritidsbåter gjelder fra 16. juni 1998, og arbeidsbåter var ikke omfattet.
 
 ## Modellbetegnelse
 

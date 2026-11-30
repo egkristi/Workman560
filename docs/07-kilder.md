@@ -4,7 +4,6 @@
 - Kjøpekontrakt fra Sandnessjøen Røde Kors til Erling G. Kristiansen, signert 13.10.2025
 - E-post fra Sandnessjøen Røde Kors 15.10.2025 (kontrakt) og 01.12.2025 (registreringsstatus)
 - Kjøretøyopplysninger for FY 9386 fra Statens vegvesen, hentet 30.11.2026
-- Svar på e-post fra Kåre Holthe & Sønner AS og Kaasbøll Boats AS, 30.11.2026
 - Fotografier av båten (se [bilder](../bilder/README.md))
 
 ## Utstyr
@@ -32,12 +31,6 @@
 - Gamle fylkesbokstaver (L = Rogaland): https://olavsplates.com/norway_codelist_old.html
 - Forskrift 31.12.1997 nr. 1469: https://lovdata.no/dokument/LTI/forskrift/1997-12-31-1469
 - Evaluering av Småbåtregisteret, rapport 88/01: https://www.regjeringen.no/globalassets/upload/kilde/fin/rap/2002/0010/ddd/pdfv/153368-r88-01.pdf
-- Traficom, registration numbers: https://www.traficom.fi/en/transport/boaters/registration-numbers
-
-## Nasjonalbiblioteket
-- Søk «Workman arbeidsbåt»: https://api.nb.no/catalog/v1/items?q=Workman%20arbeidsb%C3%A5t
-- Marsteinen 19.09.2002 (sperret): https://www.nb.no/items/URN:NBN:no-nb_digavis_marsteinen_null_null_20020919_25_37_1
-- Fiskeribladet 30.05.2000 (ikke relevant, handler om personen Neal Workman)
 
 ## Salgsannonser fra Røde Kors (2025)
 - https://www.facebook.com/groups/hjelpekorps.salg/posts/sandnessj%C3%B8en-r%C3%B8de-kors-selger-to-b%C3%A5teren-workman-560-aluminiumsb%C3%A5t-en-river-420b/3081049048728599/

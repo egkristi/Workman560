@@ -1,5 +1,10 @@
 # Endringslogg
 
+## 2026-11-30 – opplysninger fra eier
+- GSD 25 er bekreftet av eier og har fått et eget avsnitt i [09 Utstyr](docs/09-utstyr.md#3-garmin-gsd-25). Den er ikke lenger markert som tvilsom.
+- Mercury 75 OptiMax er oppdatert: overligger med under 50 driftstimer.
+- LED-lys montert på båten er ført inn i utstyrsregisteret, den tekniske beskrivelsen og README.
+
 ## 2026-11-30 – utstyrsregister
 - Nytt kapittel [09 Utstyr](docs/09-utstyr.md) om Mercury 75 OptiMax, Garmin GPSMAP 7410xsv, styring og fjernkontroll, instrumenter, lys, antenne, oppbevaring og henger, med en liste over sikkerhetsutstyr.
 - Garmin-enheten er identifisert ut fra annonsebilder av forsiden («GPSmap XSV») og tilkoblingene bak (J1939, NMEA 2000, Ethernet, 8- og 12-pin XDCR, FCC ID IPH-02438). Dette stemmer med det eier selv oppga 11.06.2026.

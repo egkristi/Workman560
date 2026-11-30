@@ -37,5 +37,5 @@ Følg Mercurys serviceintervaller. Typisk:
 
 | Dato | Arbeid | Utført av | Timer (motor) | Merknad |
 |---|---|---|---|---|
-| 13.10.2025 | Overtatt fra Sandnessjøen Røde Kors | – | ca. 20 | |
+| 13.10.2025 | Overtatt fra Sandnessjøen Røde Kors | – | < 50 | Selgeren oppga ca. 20 timer |
 | | | | | |

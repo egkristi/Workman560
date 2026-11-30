@@ -7,6 +7,16 @@
 - Svar på e-post fra Kåre Holthe & Sønner AS og Kaasbøll Boats AS, 30.11.2026
 - Fotografier av båten (se [bilder](../bilder/README.md))
 
+## Utstyr
+- Eiers Google Drive, mappen «Workman 560»: kontraktskanninger, egne bilder fra 13., 14. og 24.10.2025 og annonsebildene fra Røde Kors (blant annet Mercury-motoren og forside og bakside av Garmin-enheten)
+- E-post fra eier 11.06.2026, «Garmin GPSMAP 7410xsv» (kartplotter for Workman 560)
+- Garmin, GPSMAP 7x10 Specifications: https://www8.garmin.com/manuals/webhelp/gpsmap7400-7600/EN-US/GUID-9F18A13F-99A4-4405-A664-CFDD749DCA65.html
+- Garmin, Connector View (GPSMAP 7410xsv): https://www8.garmin.com/manuals/webhelp/gpsmap7400-7600/EN-GB/GUID-2757BB4E-55E4-4A56-8122-F52A4CBFDE7B.html
+- Garmin, produktside GPSMAP 7410xsv: https://www.garmin.com/nb-NO/p/169207/
+- Garmin, produkt 010-D0303-00: https://www.garmin.com/nb-NO/p/34813/pn/010-D0303-00/
+- J.D. Power, Mercury OptiMax 75 (typedata): https://www.jdpower.com/boats/2012/mercury/75elpt/32022252/outboard-motors
+- Google Photos er ikke søkt, fordi det ikke finnes noen kobling til Google Photos
+
 ## Workman-serien og Åland
 - SökBåt.se, WORKMAN 590: https://www.sokbat.se/modell/workman/590
 - Maringuiden.se, «workman 830» (16.09.2003): https://www.maringuiden.se/forum/topic/1854-workman-830/

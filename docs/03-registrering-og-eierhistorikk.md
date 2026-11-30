@@ -32,6 +32,7 @@ Den finske tolkningen av «L» er forkastet. I Finland består registreringsnumm
 
 | Punkt | Opplysning | Nivå |
 |---|---|---|
+| Annonse | Facebook, 2025: «En workman 560 aluminiumsbåt», solgt som den er, med motor og tilhenger, og hentet i Sandnessjøen/Leirfjord | D |
 | Selger | Sandnessjøen Røde Kors (org.nr. 893 754 822) | D |
 | Kontrakt | «Kjøpekontrakt for båt – organisasjon til privatperson», signert i Sandnessjøen 13.10.2025 og sendt på e-post 15.10.2025 | D |
 | Objekt | «Workman 540», årsmodell 1995, motor «Mercury 75 Optimax», med henger FY 9386 merke Gaupen. Skrognummer og registreringsnummer står tomt | D |

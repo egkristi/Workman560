@@ -19,7 +19,8 @@ Repoet samler alt som er **bekreftet** om båten: identitet, opprinnelse, regist
 | Skrognummer (HIN/CIN) | Ikke funnet | Eier |
 | Skrog | Sveiset aluminium, knekkspant, V-bunn, mønsterplate på dørk | Foto |
 | Lengde | Ca. 18–19 fot. Ikke målt | Eier |
-| Motor | Mercury 75 OptiMax (påhengsmotor) | Kjøpekontrakt og foto |
+| Motor | Mercury 75 OptiMax (påhengsmotor, 2-takt DFI) | Kjøpekontrakt og foto |
+| Kartplotter / ekkolodd | Garmin GPSMAP 7410xsv (10", innebygd CHIRP, ClearVü og SideVü) | Foto og eier |
 | Tilhenger | Gaupen, FY 9386, registrert første gang 12.10.2006 | Statens vegvesen |
 | Tidligere eier | Sandnessjøen Røde Kors (beredskapsbåt) | Kjøpekontrakt |
 | Nåværende eier | Erling G. Kristiansen, fra 13.10.2025 | Kjøpekontrakt |
@@ -35,8 +36,9 @@ Repoet samler alt som er **bekreftet** om båten: identitet, opprinnelse, regist
 6. [Henvendelser og svar](docs/06-henvendelser.md)
 7. [Kilder](docs/07-kilder.md)
 8. [Åpne spørsmål, hypoteser og avkreftede påstander](docs/08-apne-sporsmal.md)
-9. [Bilder](bilder/README.md)
-10. [Endringslogg](CHANGELOG.md)
+9. [Utstyrsregister (Mercury, Garmin, lys, styring, henger m.m.)](docs/09-utstyr.md)
+10. [Bilder](bilder/README.md)
+11. [Endringslogg](CHANGELOG.md)
 
 ## Viktig før bruk
 

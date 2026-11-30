@@ -12,6 +12,8 @@
 | 6 | Hva gjelder «Workman»-treffene i Marsteinen 2002–2004? | Tilgang via Nasjonalbiblioteket (søknad sendt) eller svar fra avisen |
 | 7 | Hva bygger selgers årsmodell 1995 på? | Spør Sandnessjøen Røde Kors |
 | 8 | Hva står på klistremerket på akterbøylen? | Nærbilde |
+| 9 | Følger det med en Garmin GSD 25, og hvilken ekkoloddsvinger er montert? | Se etter om bord. Les av i Garmin-menyen for sonar |
+| 10 | Serienummer og årsmodell for motoren og Garmin-enheten | Typeskilt på motorbraketten, systeminformasjon i Garmin-enheten |
 
 ## Hypoteser
 

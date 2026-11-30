@@ -40,7 +40,7 @@ Til sammenligning har Workman 590 bredde 2,15 m, vekt 750 kg og anbefalt motor 9
 
 | Punkt | Opplysning | Nivå |
 |---|---|---|
-| Fabrikat / modell | Mercury 75 OptiMax (2-takts direkteinnsprøytning) | D/F |
+| Fabrikat / modell | Mercury 75 OptiMax (2-takts direkteinnsprøytning). Detaljer i [09 Utstyr](09-utstyr.md#1-mercury-75-optimax) | D/F |
 | Driftstimer ved kjøp | Ca. 20 timer, kjøpt som ny overligger av Røde Kors | E |
 | Serienummer / produksjonsår | ____ (noteres fra motorskiltet) | U |
 | Stammelengde | ____ | U |
@@ -50,8 +50,10 @@ Til sammenligning har Workman 590 bredde 2,15 m, vekt 750 kg og anbefalt motor 9
 
 | Utstyr | Opplysning | Nivå |
 |---|---|---|
-| Kartplotter / ekkolodd | Garmin GPSMAP 7410xsv med GSD 25-ekkoloddmodul, ifølge verdivurdering fra oktober 2025 | E, må verifiseres |
-| Lys | Lanterner og arbeidslys på akterbøyle og baugbøyler, roterende lys på akterbøylen | F |
+| Kartplotter / ekkolodd | Garmin GPSMAP 7410xsv, 10". Identifisert ut fra bilder av forsiden og tilkoblingene bak. Se [09 Utstyr](09-utstyr.md#2-garmin-gpsmap-7410xsv) | F/E |
+| Ekkoloddmodul GSD 25 | Bare nevnt i en AI-verdivurdering. Ikke sett om bord | E, tvilsom |
+| Lys | LED-arbeidslys og toppløs på akterbøylen, to runde lys på baugbøylene | F |
+| Fjernkontroll | Sidemontert gass- og girhendel på konsollen | F |
 | VHF / MMSI | Ingen MMSI registrert fra Røde Kors' side | D |
 
 ## Tilhenger

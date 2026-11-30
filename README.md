@@ -41,9 +41,9 @@ Repoet samler alt som er **bekreftet** om båten: identitet, opprinnelse, regist
 10. [Bilder](bilder/README.md)
 11. [Endringslogg](CHANGELOG.md)
 
-## Viktig før bruk
+## Skrogstatus
 
-En mulig lekkasje ved knekkspanten på styrbord side, ca. 1 m fra hekken, er ikke dokumentert utbedret. Det er også vertikale sveiseskjøter ca. 50 cm foran hekken på begge sider. Få skroget kontrollert av en fagperson på aluminium før båten brukes videre. Se [05 Drift og vedlikehold](docs/05-drift-og-vedlikehold.md).
+Lekkasjen ved knekkspanten på styrbord side og sveisene akter er kontrollert og utbedret på verksted på oppdrag fra Sandnessjøen Røde Kors (opplyst av eier). Navn på verkstedet, dato og arbeidsordre er etterspurt. Gjenstående punkter står i [05 Drift og vedlikehold](docs/05-drift-og-vedlikehold.md).
 
 ## Personvern
 

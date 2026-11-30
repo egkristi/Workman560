@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 2026-11-30 – skrogstatus og henvendelser
+- Lekkasjen ved knekkspanten og sveisene akter er ført som kontrollert og utbedret på verksted på oppdrag fra Røde Kors (opplyst av eier). Advarselen i README er erstattet med skrogstatus.
+- Henvendelsesloggen er oppdatert: 12 henvendelser sendt, status for hver av dem og to nye utkast.
+
 ## 2026-11-30 – bare bekreftede opplysninger
 - Fjernet avkreftede og usannsynlige spor. Repoet inneholder nå bare bekreftede opplysninger, åpne spørsmål og sannsynlige hypoteser.
 - Henvendelsesloggen er oppdatert med mottaksstatus og åtte utkast som ikke er sendt.

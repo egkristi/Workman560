@@ -6,23 +6,25 @@ Status per 30.11.2026, kontrollert mot e-postkontoen.
 
 | # | Mottaker | Spørsmål | Status |
 |---|---|---|---|
-| 1 | Nasjonalarkivet | Merkebrev eller registerkort for L-32447 i politiets register for Rogaland | Sendt, ikke besvart |
+| 1 | Nasjonalarkivet | Merkebrev eller registerkort for L-32447 i politiets register for Rogaland | Ikke besvart |
 | 2 | Småbåtregisteret, Redningsselskapet | Søk på det gamle nummeret og «Workman», og krav til ny registrering | Mottak bekreftet (saksnr. 264927) |
 | 3 | Sjøfartsdirektoratet | Historisk dokumentasjon for arbeidsbåter og krav ved privat bruk | Mottak bekreftet |
-| 4 | Nordland Røde Kors | Anskaffelses-, gave- og forsikringspapirer | Sendt, ikke besvart |
+| 4 | Nordland Røde Kors | Anskaffelses-, gave- og forsikringspapirer | Ikke besvart |
+| 5 | Ålands sjöfartsmuseum | Workman-serien, verft, konstruktør og eksport til Norge | Ikke besvart |
+| 6 | Ålandstidningen (Julius Sundbloms Bildarkiv) | Dato, anledning og fotograf for bildet av Workman 800 | Sendt videre til avisens fotografer |
+| 7 | Ålands landskapsarkiv | Foretaksregistre, avisannonser og båtmesser 1985–1998 | Ikke besvart |
+| 8 | Ålands fiskodlarförening | Oppdrettere som husker Workman-båtene | Ikke besvart |
+| 9 | SökBåt / Sweboat | Hvor oppføringen av Workman 590 kommer fra | Ikke besvart |
+| 10 | Statens vegvesen | Eierhistorikk for hengeren FY 9386 | Sendt til saksbehandler |
+| 11 | Sandnessjøen Røde Kors | Hva «540» og årsmodell 1995 bygger på, når båten kom til dem, motorfaktura | Ikke besvart |
+| 12 | Tolletaten | Hvor politiets gamle småbåtregistre ble av etter 1998 | Kom i retur. Må sendes via kontaktskjema på toll.no eller per post |
 
-## Utkast klare, ikke sendt (30.11.2026)
+## Utkast klare, ikke sendt
 
 | Mottaker | Spørsmål |
 |---|---|
-| Ålands sjöfartsmuseum | Workman-serien, verft, konstruktør og eksport til Norge |
-| Ålandstidningen (Julius Sundbloms Bildarkiv) | Dato, anledning og fotograf for bildet av Workman 800 |
-| Ålands landskapsarkiv | Foretaksregistre, avisannonser og båtmesser 1985–1998 |
-| Ålands fiskodlarförening | Oppdrettere som husker Workman-båtene |
-| SökBåt / Sweboat | Hvor oppføringen av Workman 590 kommer fra |
-| Tolletaten | Hvor politiets gamle småbåtregistre ble av etter 1998 |
-| Statens vegvesen | Eierhistorikk for hengeren FY 9386 |
-| Sandnessjøen Røde Kors (oppfølging) | Hva «540» og årsmodell 1995 bygger på, når båten kom til dem, motorfaktura |
+| Sandnessjøen Røde Kors (tillegg) | Verksted, dato og arbeidsordre for lekkasjereparasjonen |
+| Uudenkaupungin Työvene Oy (Finland) | Kjenner de Workman-serien eller verftet på Åland? |
 
 ## Tidligere korrespondanse
 

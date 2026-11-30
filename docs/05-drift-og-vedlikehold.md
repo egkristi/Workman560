@@ -1,11 +1,11 @@
 # 5. Drift og vedlikehold
 
-## Kjente avvik (må lukkes før videre bruk)
+## Kjente avvik
 
 | # | Avvik | Status | Tiltak |
 |---|---|---|---|
-| 1 | Mulig lekkasje ved knekkspanten på styrbord side, ca. 1 m fra hekken, observert ved sjøprøve | **Åpen.** Ikke dokumentert utbedret | Fagperson på aluminium skal finne og utbedre den |
-| 2 | Vertikale sveiseskjøter ca. 50 cm foran akterspeilet på begge sider (mulig forlengelse eller reparasjon) | **Åpen.** Ikke kontrollert | Kontroller sveisene og om skjøten går gjennom bunnen. Mål lengden |
+| 1 | Mulig lekkasje ved knekkspanten på styrbord side, ca. 1 m fra hekken, observert ved sjøprøve | **Lukket.** Kontrollert og utbedret på verksted på oppdrag fra Røde Kors (E) | Hent verkstedets navn, dato og arbeidsordre (etterspurt 30.11.2026) |
+| 2 | Vertikale sveiseskjøter ca. 50 cm foran akterspeilet på begge sider (mulig forlengelse eller reparasjon) | **Lukket.** Sveisene kontrollert på verksted på oppdrag fra Røde Kors (E) | Om skroget er forlenget, står som åpent spørsmål i [08](08-apne-sporsmal.md) |
 | 3 | Løftesjakler og løfteøyer uten dokumentert kapasitet | **Åpen** | Ikke løft båten i sjaklene før de er kontrollert |
 | 4 | Ukjent type bunnstoff | **Åpen** | Kontroller at bunnstoffet ikke inneholder kobber. Kobberbasert bunnstoff gir galvanisk korrosjon på aluminium |
 | 5 | Ingen dokumentert maks last, antall personer eller motorstørrelse | **Åpen** | Få en kvalifisert vurdering. Ikke bruk tall fra andre båter |
@@ -37,5 +37,6 @@ Følg Mercurys serviceintervaller. Typisk:
 
 | Dato | Arbeid | Utført av | Timer (motor) | Merknad |
 |---|---|---|---|---|
+| Før 13.10.2025 | Lekkasje ved knekkspanten styrbord og sveiser akter kontrollert og utbedret | Verksted på oppdrag fra Sandnessjøen Røde Kors | – | Opplyst av eier. Verksted, dato og arbeidsordre er etterspurt |
 | 13.10.2025 | Overtatt fra Sandnessjøen Røde Kors | – | < 50 | Selgeren oppga ca. 20 timer |
 | | | | | |

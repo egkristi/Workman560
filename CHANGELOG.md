@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 2026-12-10 – søknad til Småbåtregisteret
+- Søknad om nyregistrering i Småbåtregisteret sendt 10.12.2026 og under behandling. Registreringsnummer er ikke tildelt ennå.
+- Henvendelsesloggen er oppdatert etter e-postkontroll 10.12.2026: rettelser sendt til Nya Åland og Ålands landskapsarkiv, tillegg sendt til Transportstyrelsen.
+
 ## 2026-12-10 – maritim radiolisens
 - Radiolisens utstedt av Sjøfartsdirektoratet: SANDNESSJØEN, LE7902, MMSI 257179330, håndholdt VHF med DSC og AIS klasse B.
 - Nytt kapittel [10 Maritim radio og AIS](docs/10-maritim-radio-og-ais.md). Oppdaterte identitets-, registrerings-, utstyrs- og kildeopplysninger. Original radiolisens oppbevares privat; lisensnummer og QR-kode publiseres ikke.

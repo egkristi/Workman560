@@ -1,14 +1,14 @@
 # 6. Henvendelser og svar
 
-Status per 10.12.2026. E-poststatus er fra tidligere gjennomgang; radiolisensen er kontrollert mot dokumentet som eier har fremlagt 10.12.2026. Ingen ny e-postkontroll er gjennomført i denne oppdateringen. Bare organisasjoner er nevnt, ikke privatpersoner.
+Status per 10.12.2026. E-post er kontrollert 10.12.2026 på ettermiddagen. Bare organisasjoner er nevnt, ikke privatpersoner.
 
 ## Besvart
 
 | Mottaker | Sendt | Svar |
 |---|---|---|
-| Ålands landskapsarkiv | 30.11.2026 | 30.11.2026: Fant Nya Åland 11.05.1993 om Workman 800 og Marinkonsult, og næringskortet for Marinkonsult. Har ikke noe eget arkiv etter firmaet. Oppfølging sendt 09.12.2026 |
+| Ålands landskapsarkiv | 30.11.2026 | 30.11.2026: Fant Nya Åland 11.05.1993 om Workman 800 og Marinkonsult, og næringskortet for Marinkonsult. Har ikke noe eget arkiv etter firmaet. Oppfølging sendt 09.12.2026, rettelse sendt 10.12.2026 |
 | Fordonsmyndigheten på Åland | 09.12.2026 | 10.12.2026: To Workman-båter i båtregisteret, Workman 800 (1993) og Workman 560 nr. 94001 (1994). Se [02](02-produsent-workman-serien.md) |
-| Småbåtregisteret, Redningsselskapet | 30.11.2026 | 01.12.2026: L-32447 og Workman finnes ikke i registeret. De kan søke på tidligere eiere. Nyregistrering krever dokumentasjon på eierskap. Oppfølging sendt 10.12.2026 |
+| Småbåtregisteret, Redningsselskapet | 30.11.2026 | 01.12.2026: L-32447 og Workman finnes ikke i registeret. De kan søke på tidligere eiere. Nyregistrering krever dokumentasjon på eierskap. Oppfølging sendt 10.12.2026. Søknad om nyregistrering sendt 10.12.2026, under behandling |
 | Traficom (Finland) | 30.11.2026 | 07.12.2026: L-32447 finnes ikke i det finske registeret |
 | Tolletaten | 10.12.2026 (kontaktskjema) | 10.12.2026: Registeret ble overført i sin helhet til Redningsselskapet. Ingen data hos Tolletaten og ikke noe arkiv over innførte båter fra den tiden |
 | Sandnessjøen Røde Kors | 30.11.2026 | 04.12.2026: Fakturaer fra 2019 og 2020. 10.12.2026 (telefon): Dokumentasjonen fra kjøpet gikk tapt i en brann i 2010. Båten ble sandblåst og malt i deres eie, og motoren er byttet to ganger |
@@ -24,9 +24,9 @@ Status per 10.12.2026. E-poststatus er fra tidligere gjennomgang; radiolisensen 
 |---|---|---|
 | Nasjonalarkivet | 10.12.2026 (skjema), saksnr. 2026/24818 | Registerkort eller merkebrev for L-32447 i politiets småbåtregister (Haugesund og Stavanger politikammer) |
 | Nordland Røde Kors | 30.11.2026, oppfølging 10.12.2026 | Papirer fra kjøpet i 2006 og navnet på selgeren |
-| Nya Åland | 09.12.2026 | Efterlysning etter Workman-båtene og kjøperne |
+| Nya Åland | 09.12.2026, rettelse 10.12.2026 | Efterlysning etter Workman-båtene og kjøperne |
 | Ålandstidningen | 30.11.2026, oppfølging 09.12.2026 | Bildet av Workman 800 og efterlysning |
-| Transportstyrelsen, Sjöfartsregistret (Sverige) | 10.12.2026 | Om søsterbåten nr. 94001 ble registrert i Sverige etter 2002 |
+| Transportstyrelsen, Sjöfartsregistret (Sverige) | 10.12.2026, med tillegg samme dag | Om søsterbåten nr. 94001 ble registrert i Sverige etter 2002 |
 | Ålands fiskodlarförening | 30.11.2026, oppfølging 09.12.2026 | Medlemmer som husker Workman-båtene |
 | Uudenkaupungin Työvene Oy (Finland) | 01.12.2026, oppfølging 09.12.2026 | Kjenner de Workman-serien eller produsenten? |
 | Statens vegvesen | 30.11.2026 | Eierhistorikk for hengeren FY 9386 |
@@ -38,3 +38,4 @@ Status per 10.12.2026. E-poststatus er fra tidligere gjennomgang; radiolisensen 
 | 13.–15.10.2025 | Sandnessjøen Røde Kors | Kjøpekontrakt for to båter og to hengere |
 | 01.12.2025 | Sandnessjøen Røde Kors | Bekreftet at ingen av båtene var registrert fra deres side |
 | 10.12.2026 | Sjøfartsdirektoratet | Radiolisens utstedt. Fartøyets MMSI og kallesignal dokumentert, se [10](10-maritim-radio-og-ais.md). Dette er ikke et svar på den separate forespørselen om historisk fartøydokumentasjon. |
+| 10.12.2026 | Redningsselskapet | Ordrebekreftelse for nyregistrering i Småbåtregisteret. Skilt sendes i posten når registreringen er fullført |

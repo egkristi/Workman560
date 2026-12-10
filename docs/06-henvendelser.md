@@ -38,4 +38,4 @@ Status per 10.12.2026. E-post er kontrollert 10.12.2026 på ettermiddagen. Bare 
 | 13.–15.10.2025 | Sandnessjøen Røde Kors | Kjøpekontrakt for to båter og to hengere |
 | 01.12.2025 | Sandnessjøen Røde Kors | Bekreftet at ingen av båtene var registrert fra deres side |
 | 10.12.2026 | Sjøfartsdirektoratet | Radiolisens utstedt. Fartøyets MMSI og kallesignal dokumentert, se [10](10-maritim-radio-og-ais.md). Dette er ikke et svar på den separate forespørselen om historisk fartøydokumentasjon. |
-| 10.12.2026 | Redningsselskapet | Ordrebekreftelse for nyregistrering i Småbåtregisteret. Skilt sendes i posten når registreringen er fullført |
+| 10.12.2026 | Redningsselskapet | Ordrebekreftelse for nyregistrering i Småbåtregisteret. Skilt er inkludert og sendes i posten |

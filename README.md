@@ -2,7 +2,7 @@
 
 Forvaltning, drift og vedlikehold (FDV) for en åpen arbeidsbåt i sveiset aluminium av typen **WORKMAN 560**, med det historiske registreringsmerket **L-32447**.
 
-Repoet samler alt som er **bekreftet** om båten: identitet, opprinnelse, registrering, eierhistorikk, tekniske data og vedlikehold. Usikre opplysninger står i [docs/08-apne-sporsmal.md](docs/08-apne-sporsmal.md) og er merket slik.
+Repoet samler alt som er **bekreftet** om båten: identitet, produsent, registrering, eierhistorikk, tekniske data og vedlikehold. Det som ikke er avklart, står som spørsmål i [docs/08-apne-sporsmal.md](docs/08-apne-sporsmal.md).
 
 ![Workman 560](bilder/01-oversikt-baug.jpg)
 
@@ -12,18 +12,19 @@ Repoet samler alt som er **bekreftet** om båten: identitet, opprinnelse, regist
 |---|---|---|
 | Modellmerking på båten | WORKMAN 560 (begge sider av konsollen, og i motorbrønnen) | Foto |
 | Modell i kjøpekontrakt | «Workman 540» | Kjøpekontrakt 13.10.2025 |
-| Årsmodell | 1995 (oppgitt av selger) | Kjøpekontrakt 13.10.2025 |
+| Årsmodell | 1995 (oppgitt av selger, grunnlaget er ukjent) | Kjøpekontrakt 13.10.2025 |
+| Byggeår | Ukjent, tidligst 1993 (serien ble produsert fra 1993) | Se [01](docs/01-identitet.md#årsmodell) |
 | Historisk registreringsmerke | L-32447, innvendig på baugskottet | Eier og foto |
 | Tolkning av L-32447 | Politiets gamle småbåtregister, L = Rogaland, tildelt før 1998 | Offentlige kilder, se [03](docs/03-registrering-og-eierhistorikk.md) |
-| Produsent | Ikke identifisert. Workman-serien er knyttet til Mariehamn på Åland | Se [02](docs/02-produsent-workman-serien.md) |
+| Produsent | **Marinkonsult**, Sund, Åland (innehaver Mikael Sjölund), som konstruerte og bygde Workman-serien fra 1993 | Nya Åland 11.05.1993, næringskort, Fordonsmyndigheten på Åland. Se [02](docs/02-produsent-workman-serien.md) |
 | Skrognummer (HIN/CIN) | Ikke funnet | Eier |
 | Skrog | Sveiset aluminium, knekkspant, V-bunn, mønsterplate på dørk | Foto |
-| Lengde | Ca. 18–19 fot. Ikke målt | Eier |
-| Motor | Mercury 75 OptiMax (påhengsmotor, 2-takt DFI), overligger, under 50 timer | Kjøpekontrakt, foto og eier |
+| Lengde | Ca. 18–19 fot. Ikke målt. Søsterbåten Workman 560 fra samme produsent er 5,60 × 2,20 m | Eier, Fordonsmyndigheten på Åland |
+| Motor | Mercury 75 OptiMax (påhengsmotor, 2-takt DFI), 2010-modell kjøpt ny og montert 2019, under 50 timer | Kjøpekontrakt, faktura, foto og eier |
 | Kartplotter / ekkolodd | Garmin GPSMAP 7410xsv (10", innebygd CHIRP, ClearVü og SideVü) og ekkoloddmodulen Garmin GSD 25 | Foto og eier |
 | Lys | LED-lys montert på akterbøylen og baugbøylene | Foto og eier |
 | Tilhenger | Gaupen, FY 9386, registrert første gang 12.10.2006 | Statens vegvesen |
-| Tidligere eier | Sandnessjøen Røde Kors (beredskapsbåt) | Kjøpekontrakt |
+| Tidligere eier | Røde Kors (Nordland / Sandnessjøen), beredskapsbåt fra høsten 2006 | Kjøpekontrakt, Statens vegvesen, Røde Kors |
 | Nåværende eier | Erling G. Kristiansen, fra 13.10.2025 | Kjøpekontrakt |
 | Registrering i dag | Ikke i Småbåtregisteret, NOR eller med MMSI fra Røde Kors' side | E-post fra selger 01.12.2025 |
 
@@ -36,18 +37,18 @@ Repoet samler alt som er **bekreftet** om båten: identitet, opprinnelse, regist
 5. [Drift og vedlikehold](docs/05-drift-og-vedlikehold.md)
 6. [Henvendelser og svar](docs/06-henvendelser.md)
 7. [Kilder](docs/07-kilder.md)
-8. [Åpne spørsmål og hypoteser](docs/08-apne-sporsmal.md)
+8. [Åpne spørsmål](docs/08-apne-sporsmal.md)
 9. [Utstyrsregister (Mercury, Garmin, lys, styring, henger m.m.)](docs/09-utstyr.md)
 10. [Bilder](bilder/README.md)
 11. [Endringslogg](CHANGELOG.md)
 
 ## Skrogstatus
 
-Lekkasjen ved knekkspanten på styrbord side og sveisene akter er kontrollert og utbedret på verksted på oppdrag fra Sandnessjøen Røde Kors (opplyst av eier). Navn på verkstedet, dato og arbeidsordre er etterspurt. Gjenstående punkter står i [05 Drift og vedlikehold](docs/05-drift-og-vedlikehold.md).
+Lekkasjen ved knekkspanten på styrbord side og sveisene akter er kontrollert og utbedret på verksted på oppdrag fra Sandnessjøen Røde Kors (opplyst av eier). Det finnes en faktura fra SveTek AS fra 2019 for reparasjon av båten. Røde Kors har sandblåst og malt båten. Loggen og gjenstående punkter står i [05 Drift og vedlikehold](docs/05-drift-og-vedlikehold.md).
 
 ## Personvern
 
-Repoet er offentlig. Kjøpekontrakt, vognkort, personnummer, kontonummer, adresse og andre personopplysninger ligger ikke her. Originaldokumentene oppbevares privat hos eier.
+Repoet er offentlig. Kjøpekontrakt, vognkort, fakturaer, personnummer, kontonummer, adresse, motorens serienummer og andre personopplysninger ligger ikke her. Navn og adresser på tidligere eiere av andre båter er heller ikke tatt med. Originaldokumentene oppbevares privat hos eier.
 
 ## Bevisnivåer
 

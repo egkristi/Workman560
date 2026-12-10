@@ -1,5 +1,15 @@
 # Endringslogg
 
+## 2026-12-10 – produsenten identifisert
+- Produsenten er dokumentert: **Marinkonsult**, enkeltpersonforetak i Sund på Åland (næringsrett fra 27.01.1992), som konstruerte og bygde Workman-serien fra 1993. Kilder: Nya Åland 11.05.1993, næringskortet og Fordonsmyndigheten på Åland.
+- Det åländske båtregisteret har to søsterbåter: Workman 800 (1993, 8,30 × 2,85 m) og Workman 560 nr. 94001 (1994, 5,60 × 2,20 m). Eiernavn og adresser er ikke tatt med.
+- Byggeår: ukjent, tidligst 1993. «Rundt 1990» er fjernet.
+- Registrering: L-32447 finnes ikke i det finske registeret (Traficom). Tolletatens register ble overført i sin helhet til Redningsselskapet. Forespørsel til Nasjonalarkivet har saksnr. 2026/24818.
+- Røde Kors-perioden: fra høsten 2006. Dokumentasjonen gikk tapt i en brann i 2010. Båten ble sandblåst og malt i Røde Kors' eie og var umalt aluminium før det. Motoren er byttet to ganger.
+- Vedlikeholdslogg og utstyrsregister: fakturaer fra SveTek AS (2019) og Nothuset AS (2019 og 2020), blant annet Mercury 75 OptiMax (2010-modell) montert i 2019, batterier, lensepumpe, bryterpanel, LED-lys og propell.
+- Henvendelsesloggen er oppdatert med svar per 10.12.2026.
+- Hypotesene er fjernet. Kapittel 8 inneholder nå bare åpne spørsmål.
+
 ## 2026-11-30 – skrogstatus og henvendelser
 - Lekkasjen ved knekkspanten og sveisene akter er ført som kontrollert og utbedret på verksted på oppdrag fra Røde Kors (opplyst av eier). Advarselen i README er erstattet med skrogstatus.
 - Henvendelsesloggen er oppdatert: 12 henvendelser sendt, status for hver av dem og to nye utkast.

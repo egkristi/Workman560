@@ -7,24 +7,28 @@
 | Format | Én fylkesbokstav, bindestrek og løpenummer | F |
 | Ordning | Politiets småbåtregister etter lov av 3. desember 1948 om registrering og merking av småfartøyer. Registeret ble ført lokalt av politiet, med ett register per fylke | D |
 | Fylke | **L = Rogaland**, samme bokstav som på bilskilt fra før 1971 | D |
-| Tidsrom | Ordningen ble avløst da Tollvesenet etablerte det sentrale Småbåtregisteret i 1998, med nye numre på formen ABC123 | D |
-| Søkbart i dag | Nei. Redningsselskapet bekrefter at numre på formen A-12345 kommer fra Politiets Småbåtregister og ikke finnes i dagens register | D |
-| Individuell registerpost | **Ikke funnet ennå.** Forespørsel er sendt til Nasjonalarkivet 30.11.2026 | U |
+| Tidsrom | Ordningen ble avløst 01.01.1998, da Tollvesenet satte det sentrale Småbåtregisteret i drift, med nye numre på formen ABC123 | D |
+| Nummer ved salg | I den gamle ordningen ble eierskap og nummer slettet ved salg, og ny eier fikk nytt nummer. L-32447 hører derfor til én bestemt eier | D |
+| Videre forvaltning | Tollvesenets register ble overført i sin helhet til Redningsselskapet, som overtok driften i 2005. Tolletaten har ingen registerdata og ikke noe arkiv over innførte båter fra den tiden | D |
+| Søkbart i dag | Nei. Redningsselskapet finner ikke L-32447 eller modellnavnet Workman i dagens register (01.12.2026) | D |
+| Finsk register | L-32447 finnes ikke i Traficoms register (07.12.2026) | D |
+| Individuell registerpost | **Ikke funnet ennå.** Forespørsel til Nasjonalarkivet (Haugesund og Stavanger politikammer), saksnr. 2026/24818, sendt 10.12.2026 | U |
 
 **Tolkning:** Båten ble etter all sannsynlighet registrert hos politiet i Rogaland før 1998. Dette er sterkt underbygget av nummerformatet og kildene, men ikke bekreftet med registerpost.
 
-Et originalt merkebrev inneholdt kjennemerke, navn, type, byggeår, byggemateriale, største lengde og bredde, motorens fabrikknummer og eierens navn og adresse. Hvis posten finnes, gir den trolig første eier og opprinnelig lengde.
+Et originalt merkebrev inneholdt kjennemerke, navn, type, byggeår, byggemateriale, største lengde og bredde, motorens fabrikknummer og eierens navn og adresse. Hvis posten finnes, gir den eieren som hadde nummeret, registreringsdatoen og de båtdataene som ble oppgitt.
 
 ## Eierhistorikk
 
 | Periode | Eier / bruk | Nivå |
 |---|---|---|
+| 1993 eller senere | Bygd av Marinkonsult, Sund, Åland. Byggeår ukjent | D/F |
 | Før 1998 | Registrert i Rogaland (L-32447). Eier ukjent | D/H |
-| Ukjent | Arbeidsbåt «sørfra», muligens i oppdrett (opplyst av Røde Kors) | E |
-| Ca. 2006 (?) – 13.10.2025 | Sandnessjøen Røde Kors, beredskapsbåt. Malt hvit med rød stripe og «Sandnessjøen». Motoren skiftet til Mercury 75 OptiMax | D/E |
+| Fram til høsten 2006 | Eier ukjent. Kjøpt brukt av Røde Kors | E |
+| Høsten 2006 – 13.10.2025 | Røde Kors (Nordland Røde Kors / Sandnessjøen Røde Kors), beredskapsbåt. Sandblåst og malt hvit med rød stripe og «Sandnessjøen», før det umalt aluminium. Motoren byttet to ganger, sist til Mercury 75 OptiMax i 2019 | D/E |
 | Fra 13.10.2025 | Erling G. Kristiansen | D |
 
-**Tidsfesting av Røde Kors-perioden:** Tilhengeren (Gaupen FY 9386) ble registrert første gang 12.10.2006. Hvis Røde Kors kjøpte den ny til båten, var båten hos dem fra rundt 2006 (H). Eierhistorikken for hengeren hos Statens vegvesen kan bekrefte dette.
+**Tidsfesting av Røde Kors-perioden:** Tilhengeren (Gaupen FY 9386) ble registrert første gang 12.10.2006 med Nordland Røde Kors som eier (D, Statens vegvesen). Sandnessjøen Røde Kors opplyser at hengeren ble kjøpt ny samtidig med båten (E, e-post 04.12.2026). Røde Kors' egne papirer om kjøpet gikk tapt i en brann i 2010 (E, telefon 10.12.2026).
 
 ## Kjøpet (oktober 2025)
 
@@ -43,5 +47,5 @@ Et originalt merkebrev inneholdt kjennemerke, navn, type, byggeår, byggemateria
 Kjøpesum og personopplysninger står i originalkontrakten, som oppbevares privat.
 
 ## Registrering framover
-- Båten kan registreres i Småbåtregisteret (frivillig). Forespørsel om krav ved ukjent produsent, byggeår og skrognummer er sendt 30.11.2026.
+- Båten kan registreres i Småbåtregisteret (frivillig) som nyregistrering med nytt nummer. Redningsselskapet krever dokumentasjon på eierskap til båt og motor, for eksempel kjøpekontrakt eller signert bekreftelse fra selger (D, 01.12.2026).
 - Ved registrering av VHF og MMSI kreves båtdata. Bruk opplysningene i [04](04-teknisk-beskrivelse.md).

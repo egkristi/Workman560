@@ -1,24 +1,16 @@
-# 8. Åpne spørsmål og hypoteser
+# 8. Åpne spørsmål
 
-## Åpne spørsmål
+Spørsmål som ikke er avklart. Repoet inneholder ikke hypoteser.
 
 | # | Spørsmål | Hvordan avklare |
 |---|---|---|
-| 1 | Hvem produserte Workman-serien, og hvor? | Ålands sjöfartsmuseum, Ålandstidningen, verksteder i Mariehamn |
-| 2 | Er båten en Workman 560 eller 540? Kontrakten sier 540, merkingen og annonsen sier 560 | Mål lengden. Det opprinnelige merkebrevet kan gi lengden |
+| 1 | Byggeår og byggenummer for denne båten (tidligst 1993) | Registerkortet for L-32447 (Nasjonalarkivet, saksnr. 2026/24818). Produsenten. Let etter et innslått nummer på skroget |
+| 2 | Er båten en Workman 560 eller 540? Kontrakten sier 540, merkingen og annonsen sier 560 | Mål lengde og bredde. Søsterbåten Workman 560 er 5,60 × 2,20 m |
 | 3 | Er skroget forlenget ved skjøtene ca. 50 cm foran hekken? | Mål avstanden og sjekk om skjøten går gjennom bunn og innvendige profiler. Skjøten alene beviser ikke en forlengelse |
-| 4 | Første eier og registreringsdato for L-32447 | Svar fra Nasjonalarkivet. Ellers Tolletaten |
-| 5 | Når kom båten til Røde Kors? | Eierhistorikk for hengeren FY 9386 hos Statens vegvesen. Svar fra Nordland Røde Kors |
-| 6 | Hva bygger selgers årsmodell 1995 på? | Spør Sandnessjøen Røde Kors |
-| 7 | Hva står på klistremerket på akterbøylen? | Nærbilde |
-| 8 | Hvilke ekkoloddsvingere er koblet til 7410xsv og GSD 25? | Se etter om bord. Les av i Garmin-menyen for sonar |
-| 9 | Serienummer og årsmodell for motoren og Garmin-enheten | Typeskilt på motorbraketten, systeminformasjon i Garmin-enheten |
-
-## Hypoteser
-
-| Hypotese | Grunnlag | Vurdering |
-|---|---|---|
-| Bygget i Mariehamn på Åland rundt 1990 | Forumpost 2003 (Workman 830, Mariehamn), bilde av Workman 800 i Mariehamn fra 1989 eller senere, lik skrifttype | Sannsynlig, ikke bekreftet |
-| Importert til oppdrett i Rogaland | Registrert i Rogaland, robust arbeidsbåtutførelse, opplysning fra Røde Kors om arbeidsbåt «sørfra» | Mulig |
-| Konstruktør «Mikael Sjödin/Sjölin» | Én forumpost | Ubekreftet. Stavemåten er usikker |
-| Hos Røde Kors fra rundt 2006 | Hengeren ble registrert første gang 12.10.2006 | Mulig. Avhenger av om hengeren ble kjøpt ny til båten |
+| 4 | Første eier og registreringsdato for L-32447 | Svar fra Nasjonalarkivet |
+| 5 | Hvem eide båten fram til Røde Kors kjøpte den i 2006? | Registerkortet for L-32447. Søk hos Redningsselskapet på tidligere eiere. Svar fra Nordland Røde Kors |
+| 6 | Hvordan kom båten fra Åland til Rogaland? | Produsenten. Registerkortet for L-32447 |
+| 7 | Hva bygger selgers årsmodell 1995 på? | Trolig ikke mulig å avklare. Selgerens dokumentasjon gikk tapt i en brann i 2010 |
+| 8 | Hva står på klistremerket på akterbøylen? | Nærbilde |
+| 9 | Hvilke ekkoloddsvingere er koblet til 7410xsv og GSD 25? | Se etter om bord. Les av i Garmin-menyen for sonar |
+| 10 | Serienummer for Garmin-enheten og stammelengde for motoren | Systeminformasjon i Garmin-enheten. Typeskiltet på motorbraketten |

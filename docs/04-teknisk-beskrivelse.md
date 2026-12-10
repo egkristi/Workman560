@@ -14,7 +14,7 @@
 | Styreplass | Midtkonsoll med vindskjerm, ratt og håndrekker | F |
 | Akter | Nedsenket motorbrønn, badeplattform (styrbord), badetrapp (babord), akterbøyle med lys | F |
 | Beslag | Kraftige sjakler og løfteøyer. **Kapasitet ikke dokumentert** | F/U |
-| Maling | Hvit med rød stripe og svart bunnstoff. Type bunnstoff er ukjent | F/U |
+| Maling | Hvit med rød stripe og svart bunnstoff. Type bunnstoff er ukjent. Sandblåst og malt i Røde Kors' eie, før det umalt aluminium (E) | F/U/E |
 
 ## Mål
 
@@ -25,7 +25,11 @@
 | Vekt | – | Ukjent |
 | Maks motor / personer / last | – | Ukjent, ingen typeskilt |
 
-Til sammenligning har Workman 590 bredde 2,15 m, vekt 750 kg og anbefalt motor 90 hk (SökBåt.se).
+Til sammenligning (andre båter, ikke denne):
+- Søsterbåten Workman 560 nr. 94001 (1994) er registrert på Åland med 5,60 × 2,20 m, 6 personer, 35 knop og en 90 hk Evinrude (Fordonsmyndigheten på Åland).
+- Workman 590 har bredde 2,15 m, vekt 750 kg og anbefalt motor 90 hk (SökBåt.se).
+
+Tallene gjelder andre båter og kan ikke brukes som godkjent maks last, personer eller motor for denne båten.
 
 ### Måleskjema (fylles ut)
 - [ ] Total skroglengde uten motor og badeplattform: ____ mm
@@ -41,10 +45,11 @@ Til sammenligning har Workman 590 bredde 2,15 m, vekt 750 kg og anbefalt motor 9
 | Punkt | Opplysning | Nivå |
 |---|---|---|
 | Fabrikat / modell | Mercury 75 OptiMax (2-takts direkteinnsprøytning). Detaljer i [09 Utstyr](09-utstyr.md#1-mercury-75-optimax) | D/F |
-| Driftstimer | Under 50 timer. Ny overligger kjøpt av Røde Kors | E |
-| Serienummer / produksjonsår | ____ (noteres fra motorskiltet) | U |
+| Anskaffelse | 2010-modell, kjøpt ny i eske og montert av Nothuset AS, Sandnessjøen, i 2019 (faktura 60364, 17.10.2019) | D |
+| Driftstimer | Under 50 timer | E |
+| Serienummer | Står på faktura og typeskilt. Oppbevares privat | D |
 | Stammelengde | ____ | U |
-| Propell | ____ | U |
+| Propell | 77342A45, 15P, kjøpt i 2019 (faktura 60364). Ikke kontrollert om bord | D |
 
 ## Elektronikk og utstyr
 

@@ -6,22 +6,26 @@ Utstyr som er montert på eller fulgte med båten. Bevisnivåene står forklart 
 
 | # | Utstyr | Fabrikat / modell | Nivå | Kilde |
 |---|---|---|---|---|
-| 1 | Påhengsmotor | Mercury 75 OptiMax (Direct Injection) | D/F | Kjøpekontrakt, annonsebilde |
+| 1 | Påhengsmotor | Mercury 75 OptiMax (Direct Injection), 2010-modell, montert 2019 | D/F | Kjøpekontrakt, annonsebilde, faktura 60364 |
 | 2 | Kartplotter / ekkolodd | Garmin GPSMAP 7410xsv (10") | F/E | Annonsebilder (front og bakside), e-post fra eier 11.06.2026 |
 | 3 | Ekkoloddmodul | Garmin GSD 25 | E | Opplyst av eier 30.11.2026 |
 | 4 | Gjennomføring / svinger for ekkolodd | Ukjent | U | – |
-| 5 | Fjernkontroll for gass og gir | Sidemontert hendel på konsollen, styrbord | F | Annonsebilde |
+| 5 | Fjernkontroll for gass og gir | Sidemontert hendel på konsollen, styrbord. Kontrollkabler C5 16' montert 2019 | F/D | Annonsebilde, faktura 60364 |
 | 6 | Styring | Ratt på midtkonsollen. Kabel eller hydraulikk er ikke kontrollert | F/U | Annonsebilde |
 | 7 | Instrumenter | Tre runde instrumenter og tenningslås på konsollen. Type ikke avlest | F | Annonsebilde |
 | 8 | Vindskjerm | Klar skjerm i rustfri ramme på konsollen | F | Foto |
-| 9 | LED-lys | LED-lys montert på båten, blant annet et firkantet LED-arbeidslys på akterbøylen og et rundt lys på toppen av den | E/F | Eier, annonsebilde |
+| 9 | LED-lys | LED-lys montert på båten, blant annet et firkantet LED-arbeidslys på akterbøylen og et rundt lys på toppen av den. Kjøpt og montert 2019: 4 LED-arbeidslys (Nær Mod70) og ett LED-dekkslys 48 W, 10–30 V | E/F/D | Eier, annonsebilde, faktura 60364 |
 | 10 | Lys forut | To runde lys på de høye baugbøylene | F | Foto |
 | 11 | Antenne | Lang pisk-antenne akter (VHF eller annet). Type ukjent | F/U | Foto 14.10.2025 |
 | 12 | Oppbevaring | Fremre rom med luke i mønsterplate under baugbenken | F | Annonsebilde |
 | 13 | Tilhenger | Gaupen FY 9386, enkel aksel, vinsj, nesehjul | D/F | Statens vegvesen, foto. Se [04](04-teknisk-beskrivelse.md#tilhenger) |
 | 14 | VHF-radio | Ikke observert. Ingen MMSI registrert | U | E-post fra Røde Kors 01.12.2025 |
-| 15 | Batteri, hovedstrømbryter, lensepumpe | Ikke dokumentert | U | – |
-| 16 | Drivstofftank | Ikke dokumentert (fast eller løs) | U | – |
+| 15 | Batteri og lading | 2 × Varta fritids-/marinebatteri 75 Ah i batterikasser. BEP 714 140A-DVSR (fakturert som batteriladekontroll). Montert 2019 | D | Faktura 60364 |
+| 16 | Lensepumpe | Rule 500 GPH, 12 V, automatisk. Montert 2019 | D | Faktura 60364 |
+| 17 | Bryterpanel | 6 brytere (rocker, 12/24 V). Montert 2019 | D | Faktura 60364 |
+| 18 | Hovedstrømbryter | Ikke dokumentert | U | – |
+| 19 | Drivstoffsystem | Vannutskillende drivstoffilter Mercury 802893Q4 og ny drivstoffslange montert 2019. Tank ikke dokumentert (fast eller løs) | D/U | Faktura 60364 |
+| 20 | Propell | 77342A45, 15P. Kjøpt 2019. Ikke kontrollert om bord | D | Faktura 60364 |
 
 ## 1. Mercury 75 OptiMax
 
@@ -30,8 +34,12 @@ Utstyr som er montert på eller fulgte med båten. Bevisnivåene står forklart 
 | Type | Totakts påhengsmotor med direkteinnsprøyting (OptiMax, «Direct Injection» på dekselet) | F |
 | Typedata | 75 hk, tre sylindre på rekke, ca. 1,5 liter. Generelle typedata for OptiMax 75, ikke kontrollert mot motorskiltet | H |
 | Montering | Sort deksel, montert i motorbrønnen. Kabler ført fra konsollen | F |
-| Historikk | Røde Kors byttet til denne motoren. Kjøpt som ny overligger. **Under 50 driftstimer** (eier 30.11.2026). Selgeren oppga ca. 20 timer i 2025 | E |
-| Serienummer / årsmodell / stammelengde | **Må leses av** på typeskiltet på motorbraketten | U |
+| Anskaffelse | 2010-modell, kjøpt ny i eske (overligger) og montert av Nothuset AS, Sandnessjøen, høsten 2019. Faktura 60364, 17.10.2019 | D |
+| Historikk | Røde Kors har byttet motor to ganger. Dette er den siste | E |
+| Driftstimer | **Under 50** (eier 30.11.2026). Selgeren oppga ca. 20 timer i 2025 | E |
+| Serienummer | Står på faktura og typeskilt. Oppbevares privat | D |
+| Stammelengde | **Må leses av** på typeskiltet på motorbraketten | U |
+| Propell | 77342A45, 15P (faktura 60364) | D |
 | Olje | Mercury-olje beregnet for OptiMax / DFI. Ikke vanlig TC-W3 | Mercury, se manual |
 | Brukerhåndbok | Hentes fra Mercury (owner's manual) med serienummeret | – |
 

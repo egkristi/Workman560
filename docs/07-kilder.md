@@ -3,8 +3,15 @@
 ## Primærkilder (hos eier, ikke publisert)
 - Kjøpekontrakt fra Sandnessjøen Røde Kors til Erling G. Kristiansen, signert 13.10.2025
 - E-post fra Sandnessjøen Røde Kors 15.10.2025 (kontrakt) og 01.12.2025 (registreringsstatus)
+- E-post fra Sandnessjøen Røde Kors 04.12.2026 med fakturaer: SveTek AS nr. 9851 (03.09.2019), Nothuset AS nr. 60364 (17.10.2019) og nr. 62880 (14.05.2020)
+- Telefonsamtale med Sandnessjøen Røde Kors 10.12.2026 (eier)
 - Kjøretøyopplysninger for FY 9386 fra Statens vegvesen, hentet 30.11.2026
 - Fotografier av båten (se [bilder](../bilder/README.md))
+
+## Produsenten (kopier hos eier, ikke publisert)
+- Nya Åland 11.05.1993, s. 12, «Mikaels förstlingsverk en oöm krabat». Kopi fra Ålands landskapsarkiv 30.11.2026
+- Næringskort for Marinkonsult, Ålands landskapsregering (vedtak 27.01.1992). Kopi fra Ålands landskapsarkiv 30.11.2026
+- E-post fra Fordonsmyndigheten på Åland 10.12.2026 med registeropplysninger for Workman 560 og Workman 800
 
 ## Utstyr
 - Eiers Google Drive, mappen «Workman 560»: kontraktskanninger, egne bilder fra 13., 14. og 24.10.2025 og annonsebildene fra Røde Kors (blant annet Mercury-motoren og forside og bakside av Garmin-enheten)
@@ -20,9 +27,7 @@
 - SökBåt.se, WORKMAN 590: https://www.sokbat.se/modell/workman/590
 - Maringuiden.se, «workman 830» (16.09.2003): https://www.maringuiden.se/forum/topic/1854-workman-830/
 - Julius Sundbloms Bildarkiv, WORKMAN 800: https://bildarkiv.julius.ax/bildarkiv/historiskt-arkiv-80-90-tal/o7jwt9jx7rh0ysuwienq
-- F.P. von Knorring (navn og ligger i Mariehamn fra 1989): https://en.wikipedia.org/wiki/F.P._von_Knorring_(ship)
-- Ålands vattenbruksstrategi 2021–2027: https://www.regeringen.ax/sites/default/files/attachments/page/alands_vattenbruksstrategi_2021-2027.pdf
-- Algots varv / Alandia Yards: https://sv.wikipedia.org/wiki/Algots_varv
+- F.P. von Knorring (ligger i Mariehamn): https://en.wikipedia.org/wiki/F.P._von_Knorring_(ship)
 
 ## Registrering
 - Småbåtregisteret, ofte stilte spørsmål (A-12345 fra Politiets Småbåtregister): https://sbr.rs.no/?p=34
@@ -31,6 +36,10 @@
 - Gamle fylkesbokstaver (L = Rogaland): https://olavsplates.com/norway_codelist_old.html
 - Forskrift 31.12.1997 nr. 1469: https://lovdata.no/dokument/LTI/forskrift/1997-12-31-1469
 - Evaluering av Småbåtregisteret, rapport 88/01: https://www.regjeringen.no/globalassets/upload/kilde/fin/rap/2002/0010/ddd/pdfv/153368-r88-01.pdf
+- Innst. O. nr. 37 (1999–2000), Småbåtregisteret satt i drift 01.01.1998: https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Odelstinget/1999-2000/inno-199900-037/6/
+- Innst. O. nr. 37 (1999–2000), tidligere ny registrering og nytt nummer ved salg: https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Odelstinget/1999-2000/inno-199900-037/5/
+- Store norske leksikon, Småbåtregisteret (Redningsselskapet overtok i 2005): https://snl.no/sm%C3%A5b%C3%A5tregisteret
+- E-post fra Redningsselskapet 01.12.2026, Traficom 07.12.2026 og Tolletaten 10.12.2026
 
 ## Salgsannonser fra Røde Kors (2025)
 - https://www.facebook.com/groups/hjelpekorps.salg/posts/sandnessj%C3%B8en-r%C3%B8de-kors-selger-to-b%C3%A5teren-workman-560-aluminiumsb%C3%A5t-en-river-420b/3081049048728599/

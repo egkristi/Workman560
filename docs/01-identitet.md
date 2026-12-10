@@ -7,7 +7,7 @@
 | `WORKMAN 560` | Begge sider av styrekonsollen | F | Svarte store bokstaver på aluminium. Se [bilde 08](../bilder/08-utsnitt-WORKMAN.jpg) |
 | `W … 0` (trolig `WORKMAN 560`) | Fremre skott inne i motorbrønnen, bak motoren | F | Delvis skjult av motoren på [bilde 04](../bilder/04-hekk.jpg). Bør nærfotograferes |
 | `L-32447` | Innvendig på baugskottet | E/F | Svak og slitt merking. Lest av eier direkte på båten. Se [bilde 07](../bilder/07-utsnitt-L-32447.jpg) |
-| `Sandnessjøen` | Rød stripe på begge sider | F | Fra tiden hos Røde Kors |
+| `Sandnessjøen` | Rød stripe på begge sider | F | Fra tiden hos Røde Kors. Båten ble sandblåst og malt i Røde Kors' eie. Før det var den umalt aluminium (E, Sandnessjøen Røde Kors 10.12.2026) |
 | Klistremerke | Nedre tverrstiver på akterbøylen, styrbord side | F | Ikke lesbart på bildene. Bør nærfotograferes |
 
 ## Identitetsnumre
@@ -15,7 +15,7 @@
 | Type | Status |
 |---|---|
 | Skrognummer (HIN/CIN/WIN) | **Ikke funnet** (E). Kjøpekontrakten har tomt felt for skrognummer (D) |
-| Byggenummer | Ikke funnet |
+| Byggenummer | Ikke funnet. Produsenten brukte byggenumre: søsterbåten Workman 560 fra 1994 har tilvirkningsnummer 94001 i det åländske båtregisteret (D) |
 | Produsentskilt / typeskilt | Ikke funnet |
 | Registreringsnummer i dag | Ingen. Røde Kors har bekreftet at båten ikke var registrert fra deres side (D, 01.12.2025) |
 | Historisk registreringsmerke | `L-32447`, se [03 Registrering](03-registrering-og-eierhistorikk.md) |
@@ -29,9 +29,12 @@ Mangel på skrognummer er forventet for en arbeidsbåt fra før 1998. Krav om CE
 | Merking på konsollen | WORKMAN 560 | F |
 | Salgsannonse fra Røde Kors på Facebook (2025) | «Workman 560 aluminiumsbåt» | D |
 | Kjøpekontrakt 13.10.2025 | «Workman 540» | D |
+| Åländsk båtregister, søsterbåt fra samme produsent | Workman 560, 5,60 × 2,20 m | D |
 
 Kjøpekontrakten og merkingen på båten stemmer ikke overens. Merkingen og annonsen sier 560, og den tidligere eieren har trolig skrevet feil i kontrakten. Det er likevel ikke avklart, se [08 Åpne spørsmål](08-apne-sporsmal.md). Det skal skrives **WORKMAN 560** i dokumentasjonen inntil målinger eller originaldokumenter sier noe annet.
 
 ## Årsmodell
 
-**1995** ifølge selger i kjøpekontrakten (D, opplysning fra selger). Det er ikke kjent hva opplysningen bygger på. Den passer med at L-32447 ble tildelt før 1998, og med at Workman-båter var i markedet rundt 1990 (se [02](02-produsent-workman-serien.md)).
+**1995** ifølge selger i kjøpekontrakten (D, opplysning fra selger). Det er ikke kjent hva opplysningen bygger på, og selgerens dokumentasjon gikk tapt i en brann i 2010 (E).
+
+**Byggeår:** ukjent. Workman-serien ble produsert fra 1993, så båten er bygd tidligst i 1993 (D, se [02](02-produsent-workman-serien.md)).

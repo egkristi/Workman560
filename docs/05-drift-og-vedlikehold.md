@@ -4,7 +4,7 @@
 
 | # | Avvik | Status | Tiltak |
 |---|---|---|---|
-| 1 | Mulig lekkasje ved knekkspanten på styrbord side, ca. 1 m fra hekken, observert ved sjøprøve | **Lukket.** Kontrollert og utbedret på verksted på oppdrag fra Røde Kors (E) | Hent verkstedets navn, dato og arbeidsordre (etterspurt 30.11.2026) |
+| 1 | Mulig lekkasje ved knekkspanten på styrbord side, ca. 1 m fra hekken, observert ved sjøprøve | **Lukket.** Kontrollert og utbedret på verksted på oppdrag fra Røde Kors (E) | Det finnes en faktura fra SveTek AS fra 2019 for reparasjon av båten (se loggen). Om det er samme arbeid, er ikke avklart |
 | 2 | Vertikale sveiseskjøter ca. 50 cm foran akterspeilet på begge sider (mulig forlengelse eller reparasjon) | **Lukket.** Sveisene kontrollert på verksted på oppdrag fra Røde Kors (E) | Om skroget er forlenget, står som åpent spørsmål i [08](08-apne-sporsmal.md) |
 | 3 | Løftesjakler og løfteøyer uten dokumentert kapasitet | **Åpen** | Ikke løft båten i sjaklene før de er kontrollert |
 | 4 | Ukjent type bunnstoff | **Åpen** | Kontroller at bunnstoffet ikke inneholder kobber. Kobberbasert bunnstoff gir galvanisk korrosjon på aluminium |
@@ -37,6 +37,11 @@ Følg Mercurys serviceintervaller. Typisk:
 
 | Dato | Arbeid | Utført av | Timer (motor) | Merknad |
 |---|---|---|---|---|
+| 2006–2025, dato ukjent | Båten sandblåst og malt (før det umalt aluminium) | På oppdrag fra Røde Kors | – | Opplyst av Sandnessjøen Røde Kors 10.12.2026. Verksted ukjent |
+| 2006–2019, dato ukjent | Første motorbytte i Røde Kors' eie. Motortype ukjent | På oppdrag fra Røde Kors | – | Opplyst av Sandnessjøen Røde Kors 10.12.2026 |
+| 26.08.–03.09.2019 | «Reparasjon av alu-båt», fastpris. Båten levert ved verkstedet | SveTek AS, Sandnessjøen | – | Faktura 9851 (D). Røde Kors tror det var sveising under båten (E) |
+| 09.09.–17.10.2019 | Ny Mercury 75 OptiMax (2010-modell, ny i eske) med propell 77342A45 15P. Nye kontrollkabler C5 16', vannutskillende drivstoffilter 802893Q4, drivstoffslange, 2 × Varta 75 Ah batteri i batterikasser, BEP 714 140A-DVSR batteriladekontroll, Rule 500 GPH automatisk lensepumpe, bryterpanel med 6 brytere, 4 LED-arbeidslys (Mod70), LED-dekkslys 48 W, kuleventiler og slangekoblinger. Montering | Nothuset AS, Sandnessjøen | 0 | Faktura 60364, «Båt Repp.» (D) |
+| 14.05.2020 | 3 kjølruller 185 × 85 til båthengeren | Nothuset AS | – | Faktura 62880 (D) |
 | Før 13.10.2025 | Lekkasje ved knekkspanten styrbord og sveiser akter kontrollert og utbedret | Verksted på oppdrag fra Sandnessjøen Røde Kors | – | Opplyst av eier. Verksted, dato og arbeidsordre er etterspurt |
 | 13.10.2025 | Overtatt fra Sandnessjøen Røde Kors | – | < 50 | Selgeren oppga ca. 20 timer |
 | | | | | |

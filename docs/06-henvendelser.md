@@ -1,30 +1,35 @@
 # 6. Henvendelser og svar
 
-Status per 30.11.2026, kontrollert mot e-postkontoen.
+Status per 10.12.2026, kontrollert mot e-postkontoen. Bare organisasjoner er nevnt, ikke privatpersoner.
 
-## Sendt 30.11.2026
+## Besvart
 
-| # | Mottaker | Spørsmål | Status |
-|---|---|---|---|
-| 1 | Nasjonalarkivet | Merkebrev eller registerkort for L-32447 i politiets register for Rogaland | Ikke besvart |
-| 2 | Småbåtregisteret, Redningsselskapet | Søk på det gamle nummeret og «Workman», og krav til ny registrering | Mottak bekreftet (saksnr. 264927) |
-| 3 | Sjøfartsdirektoratet | Historisk dokumentasjon for arbeidsbåter og krav ved privat bruk | Mottak bekreftet |
-| 4 | Nordland Røde Kors | Anskaffelses-, gave- og forsikringspapirer | Ikke besvart |
-| 5 | Ålands sjöfartsmuseum | Workman-serien, verft, konstruktør og eksport til Norge | Ikke besvart |
-| 6 | Ålandstidningen (Julius Sundbloms Bildarkiv) | Dato, anledning og fotograf for bildet av Workman 800 | Sendt videre til avisens fotografer |
-| 7 | Ålands landskapsarkiv | Foretaksregistre, avisannonser og båtmesser 1985–1998 | Ikke besvart |
-| 8 | Ålands fiskodlarförening | Oppdrettere som husker Workman-båtene | Ikke besvart |
-| 9 | SökBåt / Sweboat | Hvor oppføringen av Workman 590 kommer fra | Ikke besvart |
-| 10 | Statens vegvesen | Eierhistorikk for hengeren FY 9386 | Sendt til saksbehandler |
-| 11 | Sandnessjøen Røde Kors | Hva «540» og årsmodell 1995 bygger på, når båten kom til dem, motorfaktura | Ikke besvart |
-| 12 | Tolletaten | Hvor politiets gamle småbåtregistre ble av etter 1998 | Kom i retur. Må sendes via kontaktskjema på toll.no eller per post |
+| Mottaker | Sendt | Svar |
+|---|---|---|
+| Ålands landskapsarkiv | 30.11.2026 | 30.11.2026: Fant Nya Åland 11.05.1993 om Workman 800 og Marinkonsult, og næringskortet for Marinkonsult. Har ikke noe eget arkiv etter firmaet. Oppfølging sendt 09.12.2026 |
+| Fordonsmyndigheten på Åland | 09.12.2026 | 10.12.2026: To Workman-båter i båtregisteret, Workman 800 (1993) og Workman 560 nr. 94001 (1994). Se [02](02-produsent-workman-serien.md) |
+| Småbåtregisteret, Redningsselskapet | 30.11.2026 | 01.12.2026: L-32447 og Workman finnes ikke i registeret. De kan søke på tidligere eiere. Nyregistrering krever dokumentasjon på eierskap. Oppfølging sendt 10.12.2026 |
+| Traficom (Finland) | 30.11.2026 | 07.12.2026: L-32447 finnes ikke i det finske registeret |
+| Tolletaten | 10.12.2026 (kontaktskjema) | 10.12.2026: Registeret ble overført i sin helhet til Redningsselskapet. Ingen data hos Tolletaten og ikke noe arkiv over innførte båter fra den tiden |
+| Sandnessjøen Røde Kors | 30.11.2026 | 04.12.2026: Fakturaer fra 2019 og 2020. 10.12.2026 (telefon): Dokumentasjonen fra kjøpet gikk tapt i en brann i 2010. Båten ble sandblåst og malt i deres eie, og motoren er byttet to ganger |
+| Ålands sjöfartsmuseum | 30.11.2026 | 01.12.2026: Ingen opplysninger om Workman-båtene. Anbefalte efterlysning i Nya Åland og Ålandstidningen |
+| SökBåt | 30.11.2026 | 30.11.2026: Ingen flere opplysninger enn det som er publisert |
+| Shipsforsale Sweden | 09.12.2026 | 10.12.2026: Har aldri solgt en Workman og kjenner ikke til båtene |
+| Alukin | 09.12.2026 | 10.12.2026: Kjenner ikke til Workman-båtene |
+| Sjøfartsdirektoratet | 30.11.2026 | Mottak bekreftet |
 
-## Utkast klare, ikke sendt
+## Venter på svar
 
-| Mottaker | Spørsmål |
-|---|---|
-| Sandnessjøen Røde Kors (tillegg) | Verksted, dato og arbeidsordre for lekkasjereparasjonen |
-| Uudenkaupungin Työvene Oy (Finland) | Kjenner de Workman-serien eller verftet på Åland? |
+| Mottaker | Sendt | Spørsmål |
+|---|---|---|
+| Nasjonalarkivet | 10.12.2026 (skjema), saksnr. 2026/24818 | Registerkort eller merkebrev for L-32447 i politiets småbåtregister (Haugesund og Stavanger politikammer) |
+| Nordland Røde Kors | 30.11.2026, oppfølging 10.12.2026 | Papirer fra kjøpet i 2006 og navnet på selgeren |
+| Nya Åland | 09.12.2026 | Efterlysning etter Workman-båtene og kjøperne |
+| Ålandstidningen | 30.11.2026, oppfølging 09.12.2026 | Bildet av Workman 800 og efterlysning |
+| Transportstyrelsen, Sjöfartsregistret (Sverige) | 10.12.2026 | Om søsterbåten nr. 94001 ble registrert i Sverige etter 2002 |
+| Ålands fiskodlarförening | 30.11.2026, oppfølging 09.12.2026 | Medlemmer som husker Workman-båtene |
+| Uudenkaupungin Työvene Oy (Finland) | 01.12.2026, oppfølging 09.12.2026 | Kjenner de Workman-serien eller produsenten? |
+| Statens vegvesen | 30.11.2026 | Eierhistorikk for hengeren FY 9386 |
 
 ## Tidligere korrespondanse
 

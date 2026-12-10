@@ -59,7 +59,7 @@ Tallene gjelder andre båter og kan ikke brukes som godkjent maks last, personer
 | Ekkoloddmodul | Garmin GSD 25, koblet til GPSMAP 7410xsv. Se [09 Utstyr](09-utstyr.md#3-garmin-gsd-25) | E |
 | Lys | LED-lys montert på båten: arbeidslys og topplys på akterbøylen, to runde lys på baugbøylene | E/F |
 | Fjernkontroll | Sidemontert gass- og girhendel på konsollen | F |
-| VHF / MMSI | Ingen MMSI registrert fra Røde Kors' side | D |
+| VHF / MMSI / AIS | Radiolisens utstedt 10.12.2026 for håndholdt VHF med DSC og AIS klasse B. MMSI 257179330, kallesignal LE7902. Fysisk installasjon ikke dokumentert. Se [10](10-maritim-radio-og-ais.md) | D/U |
 
 ## Tilhenger
 

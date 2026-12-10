@@ -19,13 +19,14 @@ Utstyr som er montert på eller fulgte med båten. Bevisnivåene står forklart 
 | 11 | Antenne | Lang pisk-antenne akter (VHF eller annet). Type ukjent | F/U | Foto 14.10.2025 |
 | 12 | Oppbevaring | Fremre rom med luke i mønsterplate under baugbenken | F | Annonsebilde |
 | 13 | Tilhenger | Gaupen FY 9386, enkel aksel, vinsj, nesehjul | D/F | Statens vegvesen, foto. Se [04](04-teknisk-beskrivelse.md#tilhenger) |
-| 14 | VHF-radio | Ikke observert. Ingen MMSI registrert | U | E-post fra Røde Kors 01.12.2025 |
+| 14 | VHF-radio | 1 × håndholdt VHF med DSC omfattet av radiolisensen. Fabrikat, modell og fysisk installasjon ikke dokumentert | D/U | Radiolisens 10.12.2026 |
 | 15 | Batteri og lading | 2 × Varta fritids-/marinebatteri 75 Ah i batterikasser. BEP 714 140A-DVSR (fakturert som batteriladekontroll). Montert 2019 | D | Faktura 60364 |
 | 16 | Lensepumpe | Rule 500 GPH, 12 V, automatisk. Montert 2019 | D | Faktura 60364 |
 | 17 | Bryterpanel | 6 brytere (rocker, 12/24 V). Montert 2019 | D | Faktura 60364 |
 | 18 | Hovedstrømbryter | Ikke dokumentert | U | – |
 | 19 | Drivstoffsystem | Vannutskillende drivstoffilter Mercury 802893Q4 og ny drivstoffslange montert 2019. Tank ikke dokumentert (fast eller løs) | D/U | Faktura 60364 |
 | 20 | Propell | 77342A45, 15P (13¾ × 15). Kjøpt 2019. Ikke kontrollert om bord. En propell Mercury 13¾ × 15 ble kjøpt i 2020, men fakturaen sier ikke hvilken båt den var til | D | Faktura 60364 og 63779 |
+| 21 | AIS | 1 × AIS klasse B-transponder omfattet av radiolisensen. Fabrikat, modell, godkjenning og installasjon ikke dokumentert | D/U | Radiolisens 10.12.2026, se [10](10-maritim-radio-og-ais.md) |
 
 ## 1. Mercury 75 OptiMax
 
@@ -85,6 +86,6 @@ Dette er vanlig sikkerhetsutstyr for fritidsbåter. Det er ikke dokumentert om b
 - [ ] Brannslukker
 - [ ] Øsekar eller lensepumpe, åre eller padleåre, anker med tau
 - [ ] Lanterner som virker (kontroller dem)
-- [ ] VHF-radio med DSC (anbefalt). Krever MMSI
+- [ ] Kontroller håndholdt VHF med DSC og AIS klasse B, korrekt programmering og installasjon. Radiolisens og MMSI er tildelt. Se [10](10-maritim-radio-og-ais.md).
 - [ ] Førstehjelpsskrin, nødsignaler, verktøy og reservesikringer
 - [ ] Dødmannsknapp på motoren (kontroller at den virker, med snor)

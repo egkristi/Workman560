@@ -1,5 +1,10 @@
 # Endringslogg
 
+## 2026-12-10 – maritim radiolisens
+- Radiolisens utstedt av Sjøfartsdirektoratet: SANDNESSJØEN, LE7902, MMSI 257179330, håndholdt VHF med DSC og AIS klasse B.
+- Nytt kapittel [10 Maritim radio og AIS](docs/10-maritim-radio-og-ais.md). Oppdaterte identitets-, registrerings-, utstyrs- og kildeopplysninger. Original radiolisens oppbevares privat; lisensnummer og QR-kode publiseres ikke.
+- Radioidentiteten er skilt fra båtregistrering og historisk registreringsmerke. Faktisk montering og programmering av utstyr er ikke bekreftet. Ingen ny e-post- eller Drive-kontroll er gjennomført.
+
 ## 2026-12-10 – produsenten identifisert
 - Forsikringsbeviset for 2023–2024 oppgir også årsmodell 1995. Identifikasjonskoden i beviset finnes ikke på båten og er ikke et skrognummer.
 - Faktura 63779 fra Nothuset AS (16.07.2020): propell Mercury 13¾ × 15 og vinsjbelte. Fakturaen sier ikke hvilken båt.

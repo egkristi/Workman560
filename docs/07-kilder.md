@@ -1,6 +1,7 @@
 # 7. Kilder
 
 ## Primærkilder (hos eier, ikke publisert)
+- Sjøfartsdirektoratet: «Tillatelse til å opprette og drive radioinstallasjoner om bord i skip og andre innretninger til havs», SANDNESSJØEN, utstedt i Haugesund 10.12.2026, s. 1. Originaldokument fremlagt av eier; ikke publisert. Se [10](10-maritim-radio-og-ais.md).
 - Kjøpekontrakt fra Sandnessjøen Røde Kors til Erling G. Kristiansen, signert 13.10.2025
 - E-post fra Sandnessjøen Røde Kors 15.10.2025 (kontrakt) og 01.12.2025 (registreringsstatus)
 - E-post fra Sandnessjøen Røde Kors 04.12.2026 med fakturaer: SveTek AS nr. 9851 (03.09.2019), Nothuset AS nr. 60364 (17.10.2019) og nr. 62880 (14.05.2020)

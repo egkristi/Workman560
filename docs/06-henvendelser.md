@@ -1,6 +1,6 @@
 # 6. Henvendelser og svar
 
-Status per 10.12.2026, kontrollert mot e-postkontoen. Bare organisasjoner er nevnt, ikke privatpersoner.
+Status per 10.12.2026. E-poststatus er fra tidligere gjennomgang; radiolisensen er kontrollert mot dokumentet som eier har fremlagt 10.12.2026. Ingen ny e-postkontroll er gjennomført i denne oppdateringen. Bare organisasjoner er nevnt, ikke privatpersoner.
 
 ## Besvart
 
@@ -37,3 +37,4 @@ Status per 10.12.2026, kontrollert mot e-postkontoen. Bare organisasjoner er nev
 |---|---|---|
 | 13.–15.10.2025 | Sandnessjøen Røde Kors | Kjøpekontrakt for to båter og to hengere |
 | 01.12.2025 | Sandnessjøen Røde Kors | Bekreftet at ingen av båtene var registrert fra deres side |
+| 10.12.2026 | Sjøfartsdirektoratet | Radiolisens utstedt. Fartøyets MMSI og kallesignal dokumentert, se [10](10-maritim-radio-og-ais.md). Dette er ikke et svar på den separate forespørselen om historisk fartøydokumentasjon. |

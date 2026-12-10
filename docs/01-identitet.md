@@ -16,7 +16,7 @@
 | Skrognummer (HIN/CIN/WIN) | **Ikke funnet** (E). Kjøpekontrakten har tomt felt for skrognummer (D). Forsikringsbeviset for 2023–2024 har «NO-ABC12345L011» i feltet Identifikasjon (D). Den koden finnes ikke på båten og skal ikke brukes som skrognummer |
 | Byggenummer | Ikke funnet. Produsenten brukte byggenumre: søsterbåten Workman 560 fra 1994 har tilvirkningsnummer 94001 i det åländske båtregisteret (D) |
 | Produsentskilt / typeskilt | Ikke funnet |
-| Registreringsnummer i båtregister | Ikke tildelt ennå. Søknad om nyregistrering i Småbåtregisteret sendt 10.12.2026 (D, ordrebekreftelse fra Redningsselskapet). Røde Kors har bekreftet at båten ikke var registrert fra deres side (D, 01.12.2025) |
+| Registreringsnummer i båtregister | **ADZ847** i Småbåtregisteret, registrert 10.12.2026 (D, e-post fra Redningsselskapet). Røde Kors hadde ikke registrert båten fra sin side (D, 01.12.2025) |
 | Fartøynavn (radio) | SANDNESSJØEN (D, radiolisens 10.12.2026) |
 | Kallesignal | LE7902 (D) |
 | Fartøyets MMSI | 257179330 (D). Se [10 Maritim radio og AIS](10-maritim-radio-og-ais.md) |

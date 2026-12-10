@@ -6,7 +6,7 @@
 - E-post fra Sandnessjøen Røde Kors 15.10.2025 (kontrakt) og 01.12.2025 (registreringsstatus)
 - E-post fra Sandnessjøen Røde Kors 04.12.2026 med fakturaer: SveTek AS nr. 9851 (03.09.2019), Nothuset AS nr. 60364 (17.10.2019) og nr. 62880 (14.05.2020)
 - Telefonsamtale med Sandnessjøen Røde Kors 10.12.2026 (eier)
-- Ordrebekreftelse fra Redningsselskapet 10.12.2026 om nyregistrering i Småbåtregisteret
+- Ordrebekreftelse fra Redningsselskapet 10.12.2026 om nyregistrering i Småbåtregisteret, og e-post samme dag om at registreringen er fullført (ADZ847)
 - Forsikringsbevis for fritidsbåtforsikring, Workman, årsmodell 1995, periode 01.06.2023–01.06.2024. Skannet av eier 10.12.2026
 - Faktura fra Nothuset AS nr. 63779 (16.07.2020) og komplett faktura nr. 60364 (fire sider). Skannet av eier 10.12.2026
 - Kjøretøyopplysninger for FY 9386 fra Statens vegvesen, hentet 30.11.2026

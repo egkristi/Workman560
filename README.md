@@ -26,7 +26,7 @@ Repoet samler alt som er **bekreftet** om båten: identitet, produsent, registre
 | Tilhenger | Gaupen, FY 9386, registrert første gang 12.10.2006 | Statens vegvesen |
 | Tidligere eier | Røde Kors (Nordland / Sandnessjøen), beredskapsbåt fra høsten 2006 | Kjøpekontrakt, Statens vegvesen, Røde Kors |
 | Nåværende eier | Erling G. Kristiansen, fra 13.10.2025 | Kjøpekontrakt |
-| Registrering (båtregister) | Søknad om nyregistrering i Småbåtregisteret sendt 10.12.2026 og under behandling. Registreringsnummer er ikke tildelt ennå. Ikke i NOR. Røde Kors hadde ikke registrert båten fra sin side | Ordrebekreftelse fra Redningsselskapet 10.12.2026, e-post fra selger 01.12.2025 |
+| Registreringsnummer | **ADZ847** i Småbåtregisteret, registrert 10.12.2026. Ikke i NOR | E-post fra Redningsselskapet 10.12.2026 |
 | Fartøynavn (radio) | SANDNESSJØEN | Radiolisens, Sjøfartsdirektoratet 10.12.2026 |
 | Kallesignal / MMSI | LE7902 / 257179330 | Radiolisens, 10.12.2026 |
 | Radiolisens | 1 × håndholdt VHF med DSC og 1 × AIS klasse B | Se [10](docs/10-maritim-radio-og-ais.md) |

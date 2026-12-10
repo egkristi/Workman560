@@ -8,7 +8,7 @@ Status per 10.12.2026. E-post er kontrollert 10.12.2026 på ettermiddagen. Bare 
 |---|---|---|
 | Ålands landskapsarkiv | 30.11.2026 | 30.11.2026: Fant Nya Åland 11.05.1993 om Workman 800 og Marinkonsult, og næringskortet for Marinkonsult. Har ikke noe eget arkiv etter firmaet. Oppfølging sendt 09.12.2026, rettelse sendt 10.12.2026 |
 | Fordonsmyndigheten på Åland | 09.12.2026 | 10.12.2026: To Workman-båter i båtregisteret, Workman 800 (1993) og Workman 560 nr. 94001 (1994). Se [02](02-produsent-workman-serien.md) |
-| Småbåtregisteret, Redningsselskapet | 30.11.2026 | 01.12.2026: L-32447 og Workman finnes ikke i registeret. De kan søke på tidligere eiere. Nyregistrering krever dokumentasjon på eierskap. Oppfølging sendt 10.12.2026. Søknad om nyregistrering sendt 10.12.2026, under behandling |
+| Småbåtregisteret, Redningsselskapet | 30.11.2026 | 01.12.2026: L-32447 og Workman finnes ikke i registeret. De kan søke på tidligere eiere. Nyregistrering krever dokumentasjon på eierskap. Oppfølging sendt 10.12.2026. Søknad om nyregistrering sendt 10.12.2026 og registrert samme dag med nummer ADZ847 |
 | Traficom (Finland) | 30.11.2026 | 07.12.2026: L-32447 finnes ikke i det finske registeret |
 | Tolletaten | 10.12.2026 (kontaktskjema) | 10.12.2026: Registeret ble overført i sin helhet til Redningsselskapet. Ingen data hos Tolletaten og ikke noe arkiv over innførte båter fra den tiden |
 | Sandnessjøen Røde Kors | 30.11.2026 | 04.12.2026: Fakturaer fra 2019 og 2020. 10.12.2026 (telefon): Dokumentasjonen fra kjøpet gikk tapt i en brann i 2010. Båten ble sandblåst og malt i deres eie, og motoren er byttet to ganger |
@@ -39,3 +39,4 @@ Status per 10.12.2026. E-post er kontrollert 10.12.2026 på ettermiddagen. Bare 
 | 01.12.2025 | Sandnessjøen Røde Kors | Bekreftet at ingen av båtene var registrert fra deres side |
 | 10.12.2026 | Sjøfartsdirektoratet | Radiolisens utstedt. Fartøyets MMSI og kallesignal dokumentert, se [10](10-maritim-radio-og-ais.md). Dette er ikke et svar på den separate forespørselen om historisk fartøydokumentasjon. |
 | 10.12.2026 | Redningsselskapet | Ordrebekreftelse for nyregistrering i Småbåtregisteret. Skilt er inkludert og sendes i posten |
+| 10.12.2026 | Redningsselskapet | Registreringen er fullført: ADZ847 |

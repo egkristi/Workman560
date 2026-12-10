@@ -48,6 +48,6 @@ Kjøpesum og personopplysninger står i originalkontrakten, som oppbevares priva
 
 ## Registrering framover
 - Båten kan registreres i Småbåtregisteret (frivillig) som nyregistrering med nytt nummer. Redningsselskapet krever dokumentasjon på eierskap til båt og motor, for eksempel kjøpekontrakt eller signert bekreftelse fra selger (D, 01.12.2026).
-- **Søknad om nyregistrering sendt 10.12.2026.** Dokumentasjon er lastet opp, og saken er under behandling hos Redningsselskapet. Registreringsnummer og skilt er ikke mottatt ennå (D, ordrebekreftelse og Min side, Redningsselskapet).
+- **Registrert i Småbåtregisteret 10.12.2026 med registreringsnummer ADZ847** (D, e-post fra Redningsselskapet). Opplysninger i registeret: navn Sandnessjøen, type motorbåt, produsent Workman, modell Workman 560, årsmodell 1995, skrogmateriale metall. Lengden i registeret (18,37 fot) er oppgitt av eier og ikke målt. Skiltet sendes i posten.
 - **Radiolisens utstedt 10.12.2026:** Sjøfartsdirektoratet har tildelt fartøynavnet SANDNESSJØEN, kallesignal LE7902 og MMSI 257179330. Lisensen omfatter håndholdt VHF med DSC og AIS klasse B. Se [10 Maritim radio og AIS](10-maritim-radio-og-ais.md).
 - Radiolisensen er en separat registrering og dokumenterer ikke innføring i Småbåtregisteret, NOR eller Fiskeridirektoratets merkeregister.

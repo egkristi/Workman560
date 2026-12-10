@@ -8,7 +8,6 @@
 | `W … 0` (trolig `WORKMAN 560`) | Fremre skott inne i motorbrønnen, bak motoren | F | Delvis skjult av motoren på [bilde 04](../bilder/04-hekk.jpg). Bør nærfotograferes |
 | `L-32447` | Innvendig på baugskottet | E/F | Svak og slitt merking. Lest av eier direkte på båten. Se [bilde 07](../bilder/07-utsnitt-L-32447.jpg) |
 | `Sandnessjøen` | Rød stripe på begge sider | F | Fra tiden hos Røde Kors. Båten ble sandblåst og malt i Røde Kors' eie. Før det var den umalt aluminium (E, Sandnessjøen Røde Kors 10.12.2026) |
-| Klistremerke | Nedre tverrstiver på akterbøylen, styrbord side | F | Ikke lesbart på bildene. Bør nærfotograferes |
 
 ## Identitetsnumre
 

@@ -11,6 +11,5 @@ Spørsmål som ikke er avklart. Repoet inneholder ikke hypoteser.
 | 5 | Hvem eide båten fram til Røde Kors kjøpte den i 2006? | Registerkortet for L-32447. Søk hos Redningsselskapet på tidligere eiere. Svar fra Nordland Røde Kors |
 | 6 | Hvordan kom båten fra Åland til Rogaland? | Produsenten. Registerkortet for L-32447 |
 | 7 | Hva bygger selgers årsmodell 1995 på? | Trolig ikke mulig å avklare. Selgerens dokumentasjon gikk tapt i en brann i 2010 |
-| 8 | Hva står på klistremerket på akterbøylen? | Nærbilde |
-| 9 | Hvilke ekkoloddsvingere er koblet til 7410xsv og GSD 25? | Se etter om bord. Les av i Garmin-menyen for sonar |
-| 10 | Serienummer for Garmin-enheten og stammelengde for motoren | Systeminformasjon i Garmin-enheten. Typeskiltet på motorbraketten |
+| 8 | Hvilke ekkoloddsvingere er koblet til 7410xsv og GSD 25? | Se etter om bord. Les av i Garmin-menyen for sonar |
+| 9 | Serienummer for Garmin-enheten og stammelengde for motoren | Systeminformasjon i Garmin-enheten. Typeskiltet på motorbraketten |

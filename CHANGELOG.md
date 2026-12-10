@@ -9,6 +9,7 @@
 - Vedlikeholdslogg og utstyrsregister: fakturaer fra SveTek AS (2019) og Nothuset AS (2019 og 2020), blant annet Mercury 75 OptiMax (2010-modell) montert i 2019, batterier, lensepumpe, bryterpanel, LED-lys og propell.
 - Henvendelsesloggen er oppdatert med svar per 10.12.2026.
 - Hypotesene er fjernet. Kapittel 8 inneholder nå bare åpne spørsmål.
+- Klistremerket på akterbøylen er tatt ut av dokumentasjonen. Det er bare Røde Kors-reklame.
 
 ## 2026-11-30 – skrogstatus og henvendelser
 - Lekkasjen ved knekkspanten og sveisene akter er ført som kontrollert og utbedret på verksted på oppdrag fra Røde Kors (opplyst av eier). Advarselen i README er erstattet med skrogstatus.

@@ -16,7 +16,6 @@ Fotografier tatt av eier i 2025–2026. De er skalert ned, og skiltene på bilen
 
 ## Bilder som mangler
 - Nærbilde av WORKMAN-merkingen i motorbrønnen
-- Nærbilde av klistremerket på akterbøylen
 - L-32447 med lys fra siden og målestokk
 - Motorskiltet (serienummer)
 - Skjøtene akter, innvendig og i bunnen

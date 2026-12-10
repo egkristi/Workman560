@@ -25,7 +25,7 @@ Utstyr som er montert på eller fulgte med båten. Bevisnivåene står forklart 
 | 17 | Bryterpanel | 6 brytere (rocker, 12/24 V). Montert 2019 | D | Faktura 60364 |
 | 18 | Hovedstrømbryter | Ikke dokumentert | U | – |
 | 19 | Drivstoffsystem | Vannutskillende drivstoffilter Mercury 802893Q4 og ny drivstoffslange montert 2019. Tank ikke dokumentert (fast eller løs) | D/U | Faktura 60364 |
-| 20 | Propell | 77342A45, 15P. Kjøpt 2019. Ikke kontrollert om bord | D | Faktura 60364 |
+| 20 | Propell | 77342A45, 15P (13¾ × 15). Kjøpt 2019. Ikke kontrollert om bord. En propell Mercury 13¾ × 15 ble kjøpt i 2020, men fakturaen sier ikke hvilken båt den var til | D | Faktura 60364 og 63779 |
 
 ## 1. Mercury 75 OptiMax
 
@@ -39,7 +39,7 @@ Utstyr som er montert på eller fulgte med båten. Bevisnivåene står forklart 
 | Driftstimer | **Under 50** (eier 30.11.2026). Selgeren oppga ca. 20 timer i 2025 | E |
 | Serienummer | Står på faktura og typeskilt. Oppbevares privat | D |
 | Stammelengde | **Må leses av** på typeskiltet på motorbraketten | U |
-| Propell | 77342A45, 15P (faktura 60364) | D |
+| Propell | 77342A45, 15P, 13¾ × 15 (faktura 60364). Ny propell 13¾ × 15 kjøpt 2020 (faktura 63779), uten angitt båt | D |
 | Olje | Mercury-olje beregnet for OptiMax / DFI. Ikke vanlig TC-W3 | Mercury, se manual |
 | Brukerhåndbok | Hentes fra Mercury (owner's manual) med serienummeret | – |
 

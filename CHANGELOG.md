@@ -1,6 +1,8 @@
 # Endringslogg
 
 ## 2026-12-10 – produsenten identifisert
+- Forsikringsbeviset for 2023–2024 oppgir også årsmodell 1995. Identifikasjonskoden i beviset finnes ikke på båten og er ikke et skrognummer.
+- Faktura 63779 fra Nothuset AS (16.07.2020): propell Mercury 13¾ × 15 og vinsjbelte. Fakturaen sier ikke hvilken båt.
 - Produsenten er dokumentert: **Marinkonsult**, enkeltpersonforetak i Sund på Åland (næringsrett fra 27.01.1992), som konstruerte og bygde Workman-serien fra 1993. Kilder: Nya Åland 11.05.1993, næringskortet og Fordonsmyndigheten på Åland.
 - Det åländske båtregisteret har to søsterbåter: Workman 800 (1993, 8,30 × 2,85 m) og Workman 560 nr. 94001 (1994, 5,60 × 2,20 m). Eiernavn og adresser er ikke tatt med.
 - Byggeår: ukjent, tidligst 1993. «Rundt 1990» er fjernet.

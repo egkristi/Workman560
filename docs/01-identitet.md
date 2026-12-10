@@ -13,7 +13,7 @@
 
 | Type | Status |
 |---|---|
-| Skrognummer (HIN/CIN/WIN) | **Ikke funnet** (E). Kjøpekontrakten har tomt felt for skrognummer (D) |
+| Skrognummer (HIN/CIN/WIN) | **Ikke funnet** (E). Kjøpekontrakten har tomt felt for skrognummer (D). Forsikringsbeviset for 2023–2024 har «NO-ABC12345L011» i feltet Identifikasjon (D). Den koden finnes ikke på båten og skal ikke brukes som skrognummer |
 | Byggenummer | Ikke funnet. Produsenten brukte byggenumre: søsterbåten Workman 560 fra 1994 har tilvirkningsnummer 94001 i det åländske båtregisteret (D) |
 | Produsentskilt / typeskilt | Ikke funnet |
 | Registreringsnummer i dag | Ingen. Røde Kors har bekreftet at båten ikke var registrert fra deres side (D, 01.12.2025) |
@@ -34,6 +34,6 @@ Kjøpekontrakten og merkingen på båten stemmer ikke overens. Merkingen og anno
 
 ## Årsmodell
 
-**1995** ifølge selger i kjøpekontrakten (D, opplysning fra selger). Det er ikke kjent hva opplysningen bygger på, og selgerens dokumentasjon gikk tapt i en brann i 2010 (E).
+**1995** ifølge selger i kjøpekontrakten (D, opplysning fra selger). Samme årsmodell står i forsikringsbeviset for perioden 01.06.2023–01.06.2024, mens Røde Kors eide båten (D). Det er ikke kjent hva opplysningen opprinnelig bygger på, og selgerens dokumentasjon gikk tapt i en brann i 2010 (E).
 
 **Byggeår:** ukjent. Workman-serien ble produsert fra 1993, så båten er bygd tidligst i 1993 (D, se [02](02-produsent-workman-serien.md)).

@@ -42,6 +42,7 @@ Følg Mercurys serviceintervaller. Typisk:
 | 26.08.–03.09.2019 | «Reparasjon av alu-båt», fastpris. Båten levert ved verkstedet | SveTek AS, Sandnessjøen | – | Faktura 9851 (D). Røde Kors tror det var sveising under båten (E) |
 | 09.09.–17.10.2019 | Ny Mercury 75 OptiMax (2010-modell, ny i eske) med propell 77342A45 15P. Nye kontrollkabler C5 16', vannutskillende drivstoffilter 802893Q4, drivstoffslange, 2 × Varta 75 Ah batteri i batterikasser, BEP 714 140A-DVSR batteriladekontroll, Rule 500 GPH automatisk lensepumpe, bryterpanel med 6 brytere, 4 LED-arbeidslys (Mod70), LED-dekkslys 48 W, kuleventiler og slangekoblinger. Montering | Nothuset AS, Sandnessjøen | 0 | Faktura 60364, «Båt Repp.» (D) |
 | 14.05.2020 | 3 kjølruller 185 × 85 til båthengeren | Nothuset AS | – | Faktura 62880 (D) |
+| 13.–16.07.2020 | Propell Mercury 13¾ × 15 og vinsjbelte 10 m | Nothuset AS | – | Faktura 63779 (D). Fakturaen sier ikke hvilken båt delene var til. Propellen har samme størrelse som 77342A45 fra 2019 |
 | Før 13.10.2025 | Lekkasje ved knekkspanten styrbord og sveiser akter kontrollert og utbedret | Verksted på oppdrag fra Sandnessjøen Røde Kors | – | Opplyst av eier. Verksted, dato og arbeidsordre er etterspurt |
 | 13.10.2025 | Overtatt fra Sandnessjøen Røde Kors | – | < 50 | Selgeren oppga ca. 20 timer |
 | | | | | |

@@ -35,6 +35,7 @@ Status per 10.12.2026. E-post er kontrollert 10.12.2026 på ettermiddagen. Bare 
 
 | Dato | Part | Innhold |
 |---|---|---|
+| 10.12.2026 | Tidligere eier (privatperson), SMS | Bekreftet at han solgte båten til Røde Kors. Opplyste at båten var arbeidsbåt for «Offshore & Marine» i Sandnes, kjøpt uten motor i Stockholm, og at han kjøpte den senere. Ingen dokumentasjon. Se [03](03-registrering-og-eierhistorikk.md#eierhistorikk) |
 | 13.–15.10.2025 | Sandnessjøen Røde Kors | Kjøpekontrakt for to båter og to hengere |
 | 01.12.2025 | Sandnessjøen Røde Kors | Bekreftet at ingen av båtene var registrert fra deres side |
 | 10.12.2026 | Sjøfartsdirektoratet | Radiolisens utstedt. Fartøyets MMSI og kallesignal dokumentert, se [10](10-maritim-radio-og-ais.md). Dette er ikke et svar på den separate forespørselen om historisk fartøydokumentasjon. |

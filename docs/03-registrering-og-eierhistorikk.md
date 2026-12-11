@@ -23,10 +23,12 @@ Et originalt merkebrev inneholdt kjennemerke, navn, type, byggeår, byggemateria
 | Periode | Eier / bruk | Nivå |
 |---|---|---|
 | 1993 eller senere | Bygd av Marinkonsult, Sund, Åland. Byggeår ukjent | D/F |
-| Før 1998 | Registrert i Rogaland (L-32447). Eier ukjent | D/H |
-| Fram til høsten 2006 | Eier ukjent. Kjøpt brukt av Røde Kors | E |
+| Før 1998 | Registrert i Rogaland (L-32447) (D/H). Arbeidsbåt for firmaet «Offshore & Marine» i Sandnes, brukt til transport til rigger i Gandsfjorden. Kjøpt uten motor i Stockholm. Motoren ble kjøpt hos Bøen i Stavanger (E). Årstall og registreringsdata er ikke dokumentert | D/E |
+| Fram til høsten 2006 | Kjøpt av en privatperson, som solgte båten til Røde Kors (E). Årstall ukjent | E |
 | Høsten 2006 – 13.10.2025 | Røde Kors (Nordland Røde Kors / Sandnessjøen Røde Kors), beredskapsbåt. Sandblåst og malt hvit med rød stripe og «Sandnessjøen», før det umalt aluminium. Motoren byttet to ganger, sist til Mercury 75 OptiMax i 2019 | D/E |
 | Fra 13.10.2025 | Erling G. Kristiansen | D |
+
+**Kilde for perioden før Røde Kors:** Opplyst på SMS 10.12.2026 av den tidligere eieren som solgte båten til Røde Kors, delvis gjengitt fra en person som var med på kjøpet i Stockholm. Ifølge kilden finnes det ingen dokumentasjon. Navn på privatpersoner er ikke tatt med.
 
 **Tidsfesting av Røde Kors-perioden:** Tilhengeren (Gaupen FY 9386) ble registrert første gang 12.10.2006 med Nordland Røde Kors som eier (D, Statens vegvesen). Sandnessjøen Røde Kors opplyser at hengeren ble kjøpt ny samtidig med båten (E, e-post 04.12.2026). Røde Kors' egne papirer om kjøpet gikk tapt i en brann i 2010 (E, telefon 10.12.2026).
 

@@ -1,5 +1,8 @@
 # Endringslogg
 
+## 2026-12-11 – opplysninger fra tidligere eier
+- Eierhistorikken har fått opplysninger fra tidligere eier (nivå E, ikke dokumentert): arbeidsbåt for «Offshore & Marine» i Sandnes, brukt til transport til rigger i Gandsfjorden, kjøpt uten motor i Stockholm med motor fra Bøen i Stavanger, deretter en privat eier som solgte båten til Røde Kors. Navn på privatpersoner er ikke tatt med.
+
 ## 2026-12-10 – registrert i Småbåtregisteret
 - Båten er registrert i Småbåtregisteret 10.12.2026 med registreringsnummer **ADZ847** (navn Sandnessjøen, Workman 560, årsmodell 1995). Lengden i registeret er oppgitt av eier og ikke målt.
 - Henvendelsesloggen er oppdatert etter e-postkontroll 10.12.2026: rettelser sendt til Nya Åland og Ålands landskapsarkiv, tillegg sendt til Transportstyrelsen.

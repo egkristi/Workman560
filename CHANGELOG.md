@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 2026-12-15 – registreringsnummer LBL355
+- Redningsselskapet fant 11.12.2026 at båten tidligere var tildelt **LBL355** i Småbåtregisteret, og slo 15.12.2026 sammen den gamle registreringen med ADZ847. Båten beholder LBL355, og ADZ847 gjelder ikke lenger.
+- Svar fra Transportstyrelsen (ingen svensk registrering funnet) og Nya Åland (ingen opplysninger) er ført inn i henvendelsesloggen.
+
 ## 2026-12-11 – opplysninger fra tidligere eier
 - Eierhistorikken har fått opplysninger fra tidligere eier (nivå E, ikke dokumentert): arbeidsbåt for «Offshore & Marine» i Sandnes, brukt til transport til rigger i Gandsfjorden, kjøpt uten motor i Stockholm med motor fra Bøen i Stavanger, deretter en privat eier som solgte båten til Røde Kors. Navn på privatpersoner er ikke tatt med.
 

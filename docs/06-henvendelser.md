@@ -8,7 +8,7 @@ Status per 10.12.2026. E-post er kontrollert 10.12.2026 på ettermiddagen. Bare 
 |---|---|---|
 | Ålands landskapsarkiv | 30.11.2026 | 30.11.2026: Fant Nya Åland 11.05.1993 om Workman 800 og Marinkonsult, og næringskortet for Marinkonsult. Har ikke noe eget arkiv etter firmaet. Oppfølging sendt 09.12.2026, rettelse sendt 10.12.2026 |
 | Fordonsmyndigheten på Åland | 09.12.2026 | 10.12.2026: To Workman-båter i båtregisteret, Workman 800 (1993) og Workman 560 nr. 94001 (1994). Se [02](02-produsent-workman-serien.md) |
-| Småbåtregisteret, Redningsselskapet | 30.11.2026 | 01.12.2026: L-32447 og Workman finnes ikke i registeret. De kan søke på tidligere eiere. Nyregistrering krever dokumentasjon på eierskap. Oppfølging sendt 10.12.2026. Søknad om nyregistrering sendt 10.12.2026 og registrert samme dag med nummer ADZ847 |
+| Småbåtregisteret, Redningsselskapet | 30.11.2026 | 01.12.2026: L-32447 og Workman finnes ikke i registeret. De kan søke på tidligere eiere. Nyregistrering krever dokumentasjon på eierskap. Oppfølging sendt 10.12.2026. Søknad om nyregistrering sendt 10.12.2026 og registrert samme dag med nummer ADZ847. 11.12.2026: Fant båten, som tidligere var tildelt LBL355. 15.12.2026: Registreringene er slått sammen, og båten beholder LBL355 |
 | Traficom (Finland) | 30.11.2026 | 07.12.2026: L-32447 finnes ikke i det finske registeret |
 | Tolletaten | 10.12.2026 (kontaktskjema) | 10.12.2026: Registeret ble overført i sin helhet til Redningsselskapet. Ingen data hos Tolletaten og ikke noe arkiv over innførte båter fra den tiden |
 | Sandnessjøen Røde Kors | 30.11.2026 | 04.12.2026: Fakturaer fra 2019 og 2020. 10.12.2026 (telefon): Dokumentasjonen fra kjøpet gikk tapt i en brann i 2010. Båten ble sandblåst og malt i deres eie, og motoren er byttet to ganger |
@@ -17,6 +17,8 @@ Status per 10.12.2026. E-post er kontrollert 10.12.2026 på ettermiddagen. Bare 
 | Shipsforsale Sweden | 09.12.2026 | 10.12.2026: Har aldri solgt en Workman og kjenner ikke til båtene |
 | Alukin | 09.12.2026 | 10.12.2026: Kjenner ikke til Workman-båtene |
 | Sjøfartsdirektoratet | 30.11.2026 | Mottak bekreftet |
+| Nya Åland | 09.12.2026, rettelse 10.12.2026 | 11.12.2026: Abonnenter har tilgang til arkivet på nett fra 2006. Ingen opplysninger om båtene |
+| Transportstyrelsen, Sjöfartsregistret (Sverige) | 10.12.2026, med tillegg samme dag | 10.12.2026: Ingen registrert båt funnet. Registeret har verken merke eller tilvirkningsnummer, og søk på lengde, bredde og byggeår ga ingen treff. Ingen registreringsplikt i Sverige for fritidsbåter under 15 m. Trenger navn på svensk eier eller kallesignal for å søke videre |
 
 ## Venter på svar
 
@@ -24,9 +26,7 @@ Status per 10.12.2026. E-post er kontrollert 10.12.2026 på ettermiddagen. Bare 
 |---|---|---|
 | Nasjonalarkivet | 10.12.2026 (skjema), saksnr. 2026/24818 | Registerkort eller merkebrev for L-32447 i politiets småbåtregister (Haugesund og Stavanger politikammer) |
 | Nordland Røde Kors | 30.11.2026, oppfølging 10.12.2026 | Papirer fra kjøpet i 2006 og navnet på selgeren |
-| Nya Åland | 09.12.2026, rettelse 10.12.2026 | Efterlysning etter Workman-båtene og kjøperne |
 | Ålandstidningen | 30.11.2026, oppfølging 09.12.2026 | Bildet av Workman 800 og efterlysning |
-| Transportstyrelsen, Sjöfartsregistret (Sverige) | 10.12.2026, med tillegg samme dag | Om søsterbåten nr. 94001 ble registrert i Sverige etter 2002 |
 | Ålands fiskodlarförening | 30.11.2026, oppfølging 09.12.2026 | Medlemmer som husker Workman-båtene |
 | Uudenkaupungin Työvene Oy (Finland) | 01.12.2026, oppfølging 09.12.2026 | Kjenner de Workman-serien eller produsenten? |
 | Statens vegvesen | 30.11.2026 | Eierhistorikk for hengeren FY 9386 |
@@ -41,3 +41,4 @@ Status per 10.12.2026. E-post er kontrollert 10.12.2026 på ettermiddagen. Bare 
 | 10.12.2026 | Sjøfartsdirektoratet | Radiolisens utstedt. Fartøyets MMSI og kallesignal dokumentert, se [10](10-maritim-radio-og-ais.md). Dette er ikke et svar på den separate forespørselen om historisk fartøydokumentasjon. |
 | 10.12.2026 | Redningsselskapet | Ordrebekreftelse for nyregistrering i Småbåtregisteret. Skilt er inkludert og sendes i posten |
 | 10.12.2026 | Redningsselskapet | Registreringen er fullført: ADZ847 |
+| 15.12.2026 | Redningsselskapet | ADZ847 slått sammen med LBL355. Skilt for LBL355 bestilt |

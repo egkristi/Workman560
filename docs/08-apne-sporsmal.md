@@ -13,3 +13,4 @@ Spørsmål som ikke er avklart. Repoet inneholder ikke hypoteser.
 | 7 | Hva bygger årsmodell 1995 på? Den står i kjøpekontrakten og i forsikringsbeviset for 2023–2024 | Trolig ikke mulig å avklare. Selgerens dokumentasjon gikk tapt i en brann i 2010 |
 | 8 | Hvilke ekkoloddsvingere er koblet til 7410xsv og GSD 25? | Se etter om bord. Les av i Garmin-menyen for sonar |
 | 9 | Serienummer for Garmin-enheten og stammelengde for motoren | Systeminformasjon i Garmin-enheten. Typeskiltet på motorbraketten |
+| 10 | Når ble LBL355 tildelt, og hvem var registrert som eier? | Spør Redningsselskapet (Småbåtregisteret) |

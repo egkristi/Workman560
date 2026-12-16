@@ -7,7 +7,7 @@
 - E-post fra Sandnessjøen Røde Kors 04.12.2026 med fakturaer: SveTek AS nr. 9851 (03.09.2019), Nothuset AS nr. 60364 (17.10.2019) og nr. 62880 (14.05.2020)
 - Telefonsamtale med Sandnessjøen Røde Kors 10.12.2026 (eier)
 - Ordrebekreftelse fra Redningsselskapet 10.12.2026 om nyregistrering i Småbåtregisteret, og e-post samme dag om at registreringen er fullført (ADZ847)
-- E-post fra Småbåtregisteret, Redningsselskapet, 11.12.2026 (båten tidligere tildelt LBL355) og 15.12.2026 (registreringene slått sammen), og ordrebekreftelse 15.12.2026 for skilt til LBL355
+- E-post fra Småbåtregisteret, Redningsselskapet, 11.12.2026 (båten tidligere tildelt LBL355) og 15.12.2026 (registreringene slått sammen, registreringshistorikk og båtdata for LBL355), og ordrebekreftelse 15.12.2026 for skilt til LBL355
 - E-post fra Transportstyrelsen, Sjöfartsregistret, 10.12.2026 og fra Nya Åland 11.12.2026
 - Forsikringsbevis for fritidsbåtforsikring, Workman, årsmodell 1995, periode 01.06.2023–01.06.2024. Skannet av eier 10.12.2026
 - Faktura fra Nothuset AS nr. 63779 (16.07.2020) og komplett faktura nr. 60364 (fire sider). Skannet av eier 10.12.2026

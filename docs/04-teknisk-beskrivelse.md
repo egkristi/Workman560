@@ -20,7 +20,7 @@
 
 | Mål | Verdi | Status |
 |---|---|---|
-| Lengde | Ca. 18–19 fot (eiers anslag) | Ikke målt |
+| Lengde | 5,55 m (18,21 fot), oppgitt ved registrering i Småbåtregisteret 2005 | Ikke målt av nåværende eier. E-post fra Redningsselskapet 15.12.2026 |
 | Bredde | – | Ikke målt |
 | Vekt | – | Ukjent |
 | Maks motor / personer / last | – | Ukjent, ingen typeskilt |

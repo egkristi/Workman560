@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 2026-12-16 – registreringshistorikk fra Småbåtregisteret
+- LBL355 ble registrert første gang i mai 2005, med samme eier til februar 2008. Ingen registrerte eiere mellom den første eieren og nåværende eier, så Røde Kors registrerte ikke båten. Båten var ikke i Småbåtregisteret mellom 1998 og mai 2005.
+- Registeret har merke «Work», modell 560, årsmodell 1994 og lengde 5,55 m (18,21 fot), oppgitt ved registreringen i 2005. Årsmodell og lengde er oppdatert i README, kapittel 1, 3 og 4, og i åpne spørsmål 2, 7 og 10.
+
 ## 2026-12-15 – registreringsnummer LBL355
 - Redningsselskapet fant 11.12.2026 at båten tidligere var tildelt **LBL355** i Småbåtregisteret, og slo 15.12.2026 sammen den gamle registreringen med ADZ847. Båten beholder LBL355, og ADZ847 gjelder ikke lenger.
 - Svar fra Transportstyrelsen (ingen svensk registrering funnet) og Nya Åland (ingen opplysninger) er ført inn i henvendelsesloggen.

@@ -24,7 +24,9 @@ Et originalt merkebrev inneholdt kjennemerke, navn, type, byggeår, byggemateria
 |---|---|---|
 | 1993 eller senere | Bygd av Marinkonsult, Sund, Åland. Byggeår ukjent | D/F |
 | Før 1998 | Registrert i Rogaland (L-32447) (D/H). Arbeidsbåt for firmaet «Offshore & Marine» i Sandnes, brukt til transport til rigger i Gandsfjorden. Kjøpt uten motor i Stockholm. Motoren ble kjøpt hos Bøen i Stavanger (E). Årstall og registreringsdata er ikke dokumentert | D/E |
+| 1998 – mai 2005 | Ikke registrert i Småbåtregisteret (D, Redningsselskapet) | D |
 | Fram til høsten 2006 | Kjøpt av en privatperson, som solgte båten til Røde Kors (E). Årstall ukjent | E |
+| Mai 2005 – februar 2008 | Registrert i Småbåtregisteret som LBL355 av én eier. Navnet utleveres ikke av personvernhensyn. Ingen registrerte eiere mellom denne og nåværende eier, så Røde Kors registrerte ikke båten (D, Redningsselskapet 15.12.2026) | D |
 | Høsten 2006 – 13.10.2025 | Røde Kors (Nordland Røde Kors / Sandnessjøen Røde Kors), beredskapsbåt. Sandblåst og malt hvit med rød stripe og «Sandnessjøen», før det umalt aluminium. Motoren byttet to ganger, sist til Mercury 75 OptiMax i 2019 | D/E |
 | Fra 13.10.2025 | Erling G. Kristiansen | D |
 
@@ -52,6 +54,6 @@ Kjøpesum og personopplysninger står i originalkontrakten, som oppbevares priva
 - Båten kan registreres i Småbåtregisteret (frivillig) som nyregistrering med nytt nummer. Redningsselskapet krever dokumentasjon på eierskap til båt og motor, for eksempel kjøpekontrakt eller signert bekreftelse fra selger (D, 01.12.2026).
 - **Registreringsnummer LBL355 i Småbåtregisteret.** Båten ble nyregistrert som ADZ847 10.12.2026. Redningsselskapet fant 11.12.2026 at båten tidligere var tildelt LBL355, og slo 15.12.2026 sammen registreringene, slik at båten beholder LBL355. ADZ847 er ikke lenger søkbart, og skiltene for ADZ847 skal klippes og kastes. Nye skilt for LBL355 er bestilt (D, e-post og ordrebekreftelse fra Redningsselskapet).
 - Opplysninger registrert 10.12.2026: navn Sandnessjøen, type motorbåt, produsent Workman, modell Workman 560, årsmodell 1995, skrogmateriale metall. Lengden (18,37 fot) er oppgitt av eier og ikke målt (D).
-- Når LBL355 ble tildelt, og hvem som var registrert som eier tidligere, er ikke kjent.
+- **Opplysninger i LBL355** (D, e-post fra Redningsselskapet 15.12.2026): første registrering mai 2005, med samme eier til februar 2008. Ingen registrerte eiere mellom den første eieren og nåværende eier. Merke «Work», modell 560, årsmodell 1994, lengde 18,21 fot / 5,55 m. Motor Mercury 75 hk, 2010-modell. Motoren er den som ble montert i 2019, og sier derfor ikke noe om den opprinnelige motoren. Navn på tidligere eiere utleveres ikke av personvernhensyn.
 - **Radiolisens utstedt 10.12.2026:** Sjøfartsdirektoratet har tildelt fartøynavnet SANDNESSJØEN, kallesignal LE7902 og MMSI 257179330. Lisensen omfatter håndholdt VHF med DSC og AIS klasse B. Se [10 Maritim radio og AIS](10-maritim-radio-og-ais.md).
 - Radiolisensen er en separat registrering og dokumenterer ikke innføring i Småbåtregisteret, NOR eller Fiskeridirektoratets merkeregister.

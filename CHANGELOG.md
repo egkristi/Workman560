@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 2026-12-20 – annonser fra Åland og svar fra Ålandstidningen
+- Marinkonsult holdt til i Svensböle i Sund i 1992 og annonserte ny adresse ved Strandnäs i Mariehamn i januar 1994. Annonserte tjenester og salgsannonsen for Workman 800 (mars–april 1994) er lagt inn i kapittel 2.
+- Marinkonsult finnes ikke i det finske foretaksregisteret YTJ. Når virksomheten opphørte, er ikke kjent.
+- Ålandstidningen opplyser at arkivbildet av Workman 800 ser ut til å være tatt i mai 1993.
+- Kapittel 6 og 7 er oppdatert. Ålandstidningen er flyttet til «Besvart».
+
 ## 2026-12-20 – håndholdt VHF
 - Håndholdt VHF er en Standard Horizon HX891BT. Ekstra MMSI 825717933 fra radiolisensen er lagt inn og lagret (oppgitt av eier). Oppdatert i kapittel 10, kapittel 4 og README.
 

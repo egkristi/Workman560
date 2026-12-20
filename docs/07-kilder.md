@@ -17,6 +17,10 @@
 ## Produsenten (kopier hos eier, ikke publisert)
 - Nya Åland 11.05.1993, s. 12, «Mikaels förstlingsverk en oöm krabat». Kopi fra Ålands landskapsarkiv 30.11.2026
 - Næringskort for Marinkonsult, Ålands landskapsregering (vedtak 27.01.1992). Kopi fra Ålands landskapsarkiv 30.11.2026
+- Avisen Åland 05.08.1992, s. 20, annonse for Marin Konsult. Kopi fra Ålands landskapsarkiv 17.12.2026
+- Avisen Åland 12.01.1994, s. 24, annonse for Marin Konsult («Ny adress!»). Datolinjen på siden sier feilaktig 1993. Kopi fra Ålands landskapsarkiv 17.12.2026
+- Avisen Åland 25.03.1994, s. 11, og 08.04.1994, s. 22, «Båtmarknad»: salgsannonse for Workman 800. Kopi fra Ålands landskapsarkiv 17.12.2026
+- E-post fra Ålands landskapsarkiv 17.12.2026 og fra Ålandstidningen 16.12.2026
 - E-post fra Fordonsmyndigheten på Åland 10.12.2026 med registeropplysninger for Workman 560 og Workman 800
 
 ## Utstyr

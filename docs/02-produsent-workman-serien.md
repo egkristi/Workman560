@@ -1,6 +1,6 @@
 # 2. Produsent og Workman-serien
 
-**Status:** Workman-serien ble konstruert og bygd av **Marinkonsult**, et enkeltpersonforetak i **Sund på Åland**, med Mikael Sjölund som innehaver. Produksjonen startet i 1993. Dette er dokumentert i et offentlig register, et næringskort og en avisartikkel fra 1993 (D).
+**Status:** Workman-serien ble konstruert og bygd av **Marinkonsult**, et enkeltpersonforetak på Åland, med Mikael Sjölund som innehaver. Firmaet holdt først til i Sund og flyttet til Mariehamn senest i januar 1994. Produksjonen startet i 1993. Dette er dokumentert i et offentlig register, et næringskort og en avisartikkel fra 1993 (D).
 
 Det individuelle byggenummeret og byggeåret for denne båten er ikke funnet. Se [01 Identitet](01-identitet.md) og [08 Åpne spørsmål](08-apne-sporsmal.md).
 
@@ -11,13 +11,16 @@ Det individuelle byggenummeret og byggeåret for denne båten er ikke funnet. Se
 | Navn | Marinkonsult | D | Næringskort, Ålands landskapsregering |
 | Foretaksform | Enkeltpersonforetak (näringsidkare) | D | Næringskort |
 | Innehaver | Mikael Sjölund | D | Næringskort, Nya Åland 11.05.1993 |
-| Sted | Svensböle, Sund kommune, Åland | D | Næringskort |
+| Sted | Svensböle, Sund kommune, Åland | D | Næringskort, annonse i Åland 05.08.1992 |
+| Ny adresse | Karlbergsvägen ved Strandnäs, Mariehamn. Annonsert som «Ny adress!» | D | Annonse i Åland 12.01.1994 |
 | Næringsrett | Vedtak 27.01.1992 | D | Næringskort |
 | Virksomhet | Konstruksjon, bygging og salg av båter, tilbehør, service og reparasjoner | D | Næringskort |
+| Annonserte tjenester | 1992: reparasjoner, plastarbeid, snekring og motorinstallasjoner. 1994: i tillegg innredning, installasjoner, aluminiumskonstruksjoner og flytebrygger | D | Annonser i Åland 05.08.1992 og 12.01.1994 |
 | Første båt | Workman 800, vist på båtutstillingen i Österhamn i Mariehamn i mai 1993 | D | Nya Åland 11.05.1993 |
 | Salg | Bygde på bestilling, med Finland og Sverige som marked | D | Nya Åland 11.05.1993 |
+| Opphør | Næringskortet sier ikke at virksomheten er avsluttet. Marinkonsult finnes ikke i det finske foretaksregisteret YTJ. Når virksomheten opphørte, er ikke kjent | D | Ålands landskapsarkiv, 17.12.2026 |
 
-Avisartikkelen og næringskortet ble funnet av Ålands landskapsarkiv (30.11.2026). Artikkelen er opphavsrettsbeskyttet og ligger ikke i repoet.
+Avisartikkelen og næringskortet ble funnet av Ålands landskapsarkiv (30.11.2026). Annonsene fra 1992 og 1994 ble funnet av samme arkiv (17.12.2026). Avissidene er opphavsrettsbeskyttet og ligger ikke i repoet.
 
 ## Dokumenterte Workman-modeller
 
@@ -29,6 +32,7 @@ Modellnummeret svarer omtrent til lengden: Workman 560 er 5,60 m og Workman 800 
 | **WORKMAN 560** (søsterbåt) | Byggeår 1994, tilvirkningsnummer 94001. 5,60 × 2,20 m, aluminium, åpen, grå, 6 personer, 35 knop. Evinrude 90 hk (1990) | D | Fordonsmyndigheten på Åland, 10.12.2026 |
 | **WORKMAN 590** | 5,90 × 2,15 m, dybde 0,30 m, 750 kg, anbefalt motor 90 hk | D | SökBåt.se |
 | **WORKMAN 800** | Byggeår 1993. 8,30 × 2,85 m, dypgående 0,85 m, aluminium, med ruff, 12 personer, 15 knop | D | Fordonsmyndigheten på Åland, 10.12.2026. Nya Åland 11.05.1993 |
+| **WORKMAN 800** (salgsannonse) | «Workman 800 -93». 8,3 × 2,85 m, 2500 kg, arbeidsbåt i aluminium, Ford 150 hk diesel, 20 knop, hydraulisk styring, pentry, 2–3 køyer, radar, VHF. Pris 185 000 mk uten moms. Telefonnummeret er Marinkonsults | D | Annonser i Åland 25.03.1994 og 08.04.1994 |
 | **WORKMAN 830** | Aluminiumsbåt «byggd på åland (Mariehamn)» | D (forumpost) | Maringuiden.se, 16.09.2003 |
 
 ## Workman-båter i det åländske båtregisteret
@@ -50,7 +54,7 @@ Tråden «workman 830» ble startet av en gjestebruker. Han skriver at aluminium
 - Lenke: https://www.maringuiden.se/forum/topic/1854-workman-830/
 
 ### Bildearkivet til Ålandstidningen
-Bildet `ArkivB_210_4a_0088.jpeg` i samlingen «Historiskt arkiv 80–90-tal», kategori «210.4 Fordon, båtar», har nøkkelordet «WORKMAN 800». Bildet viser en Workman 800 ved en trebrygge i Østre havn i Mariehamn, med skipet *F.P. von Knorring* i bakgrunnen. Workman 800 ble bygd i 1993, så bildet er tatt i 1993 eller senere.
+Bildet `ArkivB_210_4a_0088.jpeg` i samlingen «Historiskt arkiv 80–90-tal», kategori «210.4 Fordon, båtar», har nøkkelordet «WORKMAN 800». Bildet viser en Workman 800 ved en trebrygge i Østre havn i Mariehamn, med skipet *F.P. von Knorring* i bakgrunnen. Ifølge Ålandstidningen ser bildet ut til å være tatt i mai 1993 av avisens daværende sjefredaktør (e-post 16.12.2026). Det passer med båtutstillingen i Österhamn i mai 1993.
 
 - Lenke: https://bildarkiv.julius.ax/bildarkiv/historiskt-arkiv-80-90-tal/o7jwt9jx7rh0ysuwienq
 - Bildet er opphavsrettsbeskyttet og ligger derfor ikke i repoet.

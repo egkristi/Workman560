@@ -1,5 +1,8 @@
 # Endringslogg
 
+## 2026-12-20 – håndholdt VHF
+- Håndholdt VHF er en Standard Horizon HX891BT. Ekstra MMSI 825717933 fra radiolisensen er lagt inn og lagret (oppgitt av eier). Oppdatert i kapittel 10, kapittel 4 og README.
+
 ## 2026-12-16 – registreringshistorikk fra Småbåtregisteret
 - LBL355 ble registrert første gang i mai 2005, med samme eier til februar 2008. Ingen registrerte eiere mellom den første eieren og nåværende eier, så Røde Kors registrerte ikke båten. Båten var ikke i Småbåtregisteret mellom 1998 og mai 2005.
 - Registeret har merke «Work», modell 560, årsmodell 1994 og lengde 5,55 m (18,21 fot), oppgitt ved registreringen i 2005. Årsmodell og lengde er oppdatert i README, kapittel 1, 3 og 4, og i åpne spørsmål 2, 7 og 10.

@@ -29,7 +29,7 @@ Repoet samler alt som er **bekreftet** om båten: identitet, produsent, registre
 | Registreringsnummer | **LBL355** i Småbåtregisteret, første gang registrert i mai 2005. Funnet av Redningsselskapet 11.12.2026. Den nye registreringen ADZ847 fra 10.12.2026 er slått sammen med LBL355 og gjelder ikke lenger. Ikke i NOR | E-post fra Redningsselskapet 11.12. og 15.12.2026 |
 | Fartøynavn (radio) | SANDNESSJØEN | Radiolisens, Sjøfartsdirektoratet 10.12.2026 |
 | Kallesignal / MMSI | LE7902 / 257179330 | Radiolisens, 10.12.2026 |
-| Radiolisens | 1 × håndholdt VHF med DSC og 1 × AIS klasse B | Se [10](docs/10-maritim-radio-og-ais.md) |
+| Radiolisens | 1 × håndholdt VHF med DSC (Standard Horizon HX891BT, MMSI 825717933) og 1 × AIS klasse B | Se [10](docs/10-maritim-radio-og-ais.md) |
 
 ## Innhold
 
